@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-11-29",
+ "aufgenommen": "2026-11-30",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Verschiebung der Patientenbedürfnisse in der Psoriasis-Behandlung über 15 Jahre",
-  "worum_es_geht": "Analyse von 21.535 Patienten aus dem deutschen Psoriasis-Register PsoBest zeigt, wie sich Behandlungsziele zwischen 2008 und 2023 verschoben haben.",
-  "ergebnis": "Global-PNQ-Score blieb stabil (2,8-2,9). Deutlichste Zunahmen: 'Kein Brennen' (+0,46) und 'Schmerzfrei' (+0,41); Abnahmen: 'Weniger Zuzahlungen' (-0,63) und 'Normale Freizeitaktivitäten' (-0,20). Nach Adjustierung zeigte sich ein kleiner Rückgang des Gesamtscores (-0,008/Jahr), während 'Reduktion körperlicher Beeinträchtigung' zunahm (+0,021/Jahr).",
-  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte, 15 Jahre Versorgungsforschung",
-  "autoren": "Augustin M et al.",
-  "zeitschrift": "J Eur Acad Dermatol Venereol",
+  "titel": "Digitales Screening für familiären Brust- und Eierstockkrebs: iSCREEN-Fragebogen validiert",
+  "worum_es_geht": "Deutsche Studie zur Validierung eines digitalen Screening-Fragebogens (iSCREEN) zur Risikoidentifikation bei familiärem Brust- und Eierstockkrebs nach DK-FBREK-Kriterien.",
+  "ergebnis": "Konkordanz zwischen iSCREEN und ärztlicher Beurteilung: 93,75% (95%-KI 88,88-96,57%; Cohen's κ 0,875) nach Klärung unsicherer Antworten. Sensitivität 100% ohne falsch negative Klassifikationen. 96,25% der Teilnehmenden fanden iSCREEN verständlich, 61,25% bevorzugten das digitale Instrument gegenüber dem Interview.",
+  "uebertragbarkeit": "Deutsche Routinedaten, Charité Berlin, direkt übertragbar auf Versorgungspraxis",
+  "autoren": "Mehrhof NA et al.",
+  "zeitschrift": "Z Evid Fortbild Qual Gesundhwes",
   "jahr": "2026",
-  "pmid": "43104796",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43104796/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43104796"
+  "pmid": "43103891",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43103891/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43103891"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43104796"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43103891"
  }
 }
