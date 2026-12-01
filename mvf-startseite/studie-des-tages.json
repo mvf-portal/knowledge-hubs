@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-11-30",
+ "aufgenommen": "2026-12-01",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Digitales Screening für familiären Brust- und Eierstockkrebs: iSCREEN-Fragebogen validiert",
-  "worum_es_geht": "Deutsche Studie zur Validierung eines digitalen Screening-Fragebogens (iSCREEN) zur Risikoidentifikation bei familiärem Brust- und Eierstockkrebs nach DK-FBREK-Kriterien.",
-  "ergebnis": "Konkordanz zwischen iSCREEN und ärztlicher Beurteilung: 93,75% (95%-KI 88,88-96,57%; Cohen's κ 0,875) nach Klärung unsicherer Antworten. Sensitivität 100% ohne falsch negative Klassifikationen. 96,25% der Teilnehmenden fanden iSCREEN verständlich, 61,25% bevorzugten das digitale Instrument gegenüber dem Interview.",
-  "uebertragbarkeit": "Deutsche Routinedaten, Charité Berlin, direkt übertragbar auf Versorgungspraxis",
-  "autoren": "Mehrhof NA et al.",
-  "zeitschrift": "Z Evid Fortbild Qual Gesundhwes",
+  "titel": "Informale Pflege und Lebenssinn: Assoziationen bei älteren Menschen",
+  "worum_es_geht": "Deutsche Studie untersuchte Zusammenhänge zwischen informaler Betreuungstätigkeit (Angehörigenpflege) und Ikigai (Lebenssinn/-Erfüllung) bei älteren Erwachsenen.",
+  "ergebnis": "Das Abstract bietet keine konkreten quantitativen Ergebnisse, nur die Themenbeschreibung. Keine Zahlen, Odds Ratios oder signifikanten Befunde berichtet.",
+  "uebertragbarkeit": "Deutsche Daten – jedoch kein benennbares Ergebnis im Abstract verfügbar",
+  "autoren": "Hajek A et al.",
+  "zeitschrift": "J Am Med Dir Assoc",
   "jahr": "2026",
-  "pmid": "43103891",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43103891/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43103891"
+  "pmid": "43110585",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43110585/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43110585"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43103891"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43110585"
  }
 }
