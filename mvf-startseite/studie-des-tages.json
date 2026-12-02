@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-01",
+ "aufgenommen": "2026-12-02",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Informale Pflege und Lebenssinn: Assoziationen bei älteren Menschen",
-  "worum_es_geht": "Deutsche Studie untersuchte Zusammenhänge zwischen informaler Betreuungstätigkeit (Angehörigenpflege) und Ikigai (Lebenssinn/-Erfüllung) bei älteren Erwachsenen.",
-  "ergebnis": "Das Abstract bietet keine konkreten quantitativen Ergebnisse, nur die Themenbeschreibung. Keine Zahlen, Odds Ratios oder signifikanten Befunde berichtet.",
-  "uebertragbarkeit": "Deutsche Daten – jedoch kein benennbares Ergebnis im Abstract verfügbar",
-  "autoren": "Hajek A et al.",
-  "zeitschrift": "J Am Med Dir Assoc",
+  "titel": "Deutsche Präferenzgewichte für ReQoL-Messinstrument",
+  "worum_es_geht": "Ableitung deutscher Nutzenwerte für das ReQoL-Messinstrument zur Erfassung von Lebensqualität bei psychischen Erkrankungen mittels Composite-Time-Trade-Off-Methode.",
+  "ergebnis": "805 Personen der deutschen Allgemeinbevölkerung befragt, 64 Gesundheitszustände bewertet. Finale Mixed-Model mit quintischer mentaler Gesundheitskomponente, ordinaler physischer Komponente und Interaktionstermen. Nutzenwerte nun für deutsche Gesundheitsökonomische Evaluationen verfügbar.",
+  "uebertragbarkeit": "Deutsche Allgemeinbevölkerung, direkt anwendbar im deutschen Versorgungssystem",
+  "autoren": "Dams J et al.",
+  "zeitschrift": "Pharmacoeconomics",
   "jahr": "2026",
-  "pmid": "43110585",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43110585/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43110585"
+  "pmid": "43117498",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43117498/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43117498"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43110585"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43117498"
  }
 }
