@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-02",
+ "aufgenommen": "2026-12-03",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Deutsche Präferenzgewichte für ReQoL-Messinstrument",
-  "worum_es_geht": "Ableitung deutscher Nutzenwerte für das ReQoL-Messinstrument zur Erfassung von Lebensqualität bei psychischen Erkrankungen mittels Composite-Time-Trade-Off-Methode.",
-  "ergebnis": "805 Personen der deutschen Allgemeinbevölkerung befragt, 64 Gesundheitszustände bewertet. Finale Mixed-Model mit quintischer mentaler Gesundheitskomponente, ordinaler physischer Komponente und Interaktionstermen. Nutzenwerte nun für deutsche Gesundheitsökonomische Evaluationen verfügbar.",
-  "uebertragbarkeit": "Deutsche Allgemeinbevölkerung, direkt anwendbar im deutschen Versorgungssystem",
-  "autoren": "Dams J et al.",
-  "zeitschrift": "Pharmacoeconomics",
+  "titel": "Extreme Temperaturen erhöhen Notaufnahmen um 6–8% in Deutschland",
+  "worum_es_geht": "Zeitreihenanalyse mit 26,6 Millionen Notaufnahmen 2013–2022 in Deutschland untersuchte die Auswirkungen extremer Kälte und Hitze auf Krankenhauseinweisungen und Risikofaktoren auf Kreisebene.",
+  "ergebnis": "Kälterisiko (RR 1,08, 95% KI 1,07–1,08) überstieg Hitzrisiko (1,06, 95% KI 1,06–1,07). Kälterisiko höher in ländlichen (1,10) vs. städtischen Landkreisen (1,05); Hitzrisiko höher in wärmeren (1,09) vs. kühleren Regionen (1,04). Bessere Gesundheits- und Grünflächenressourcen reduzierten Hitzrisiken.",
+  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte, AOK und WIdO; direkt anwendbar auf deutsches Versorgungssystem",
+  "autoren": "Rackow B et al.",
+  "zeitschrift": "Environ Res",
   "jahr": "2026",
-  "pmid": "43117498",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43117498/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43117498"
+  "pmid": "43119197",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43119197/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43119197"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43117498"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43119197"
  }
 }
