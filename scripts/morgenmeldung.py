@@ -12,11 +12,16 @@ hoert, weiss nicht, ob alles gut ging oder ob die Wache selbst still steht.
 Diese Meldung kommt deshalb JEDEN Werktag, und ihr Ausbleiben ist dann selbst
 das Alarmzeichen. Siehe das Gedaechtnis unter vermerk-bezeugt-anwesenheit.
 
-Geprueft wird nichts Neues. Das Skript ruft die beiden vorhandenen Pruefungen
-auf, beide im Trockenmodus, und fasst sie zusammen:
+Geprueft wird nichts Neues. Das Skript ruft die vorhandenen Pruefungen
+auf und fasst sie zusammen. Die ersten beiden laufen trocken, die dritte
+nicht mehr: Seit dem 03.12.2026 zieht sie zurueckliegende Klone nach,
+statt denselben Handgriff jeden Morgen zu verlangen. Was sie geholt hat,
+steht im Text der Mail, und in den Betreff kommt nur, was das Holen
+ueberlebt hat.
 
     laufwache.py --trocken --ohne-mail   Ist heute jeder der 20 Hubs gelaufen?
     versand_bericht.py --trocken         Was wurde terminiert, was gestoppt?
+    klon_wache.py --still --nachziehen   Klone holen, Rest melden
 
 Die Kernaussage steht im BETREFF, nicht im Text. Peter liest sie unterwegs
 am Telefon, und dort sieht er oft nur die Betreffzeile.
@@ -91,6 +96,19 @@ def main() -> int:
                                ["scripts/laufwache.py", "--trocken", "--ohne-mail"])
     bericht, bericht_ok = pruefung("Sammelbericht",
                                    ["scripts/versand_bericht.py", "--trocken"])
+    # Dritte Pruefung seit 01.12.2026: Haengen die Portal-Klone auf diesem
+    # Rechner hinter dem ausgelieferten Stand? Am 01.12. lagen siebzehn von
+    # zwanzig sechzehn Laeufe zurueck, eine Woche lang, ohne dass es auffiel.
+    # Der Code war in Ordnung, es sah nur niemand hin. Diese Zeile ist die
+    # Reparatur, nicht das Aufraeumen von damals.
+    # Seit dem 03.12.2026 mit --nachziehen. Der Rueckstand kam taeglich
+    # wieder, weil die Laeufe auf GitHub arbeiten und hier niemand holt,
+    # und eine Warnung, die jeden Morgen denselben Handgriff verlangt,
+    # wird nach einer Woche ueberlesen. Gezogen wird nur, wo nichts zu
+    # verlieren ist, siehe nachziehen() in klon_wache.py.
+    klone, klone_ok = pruefung("Klon-Wache",
+                               ["scripts/klon_wache.py", "--still",
+                                "--nachziehen"])
 
     terminiert, gestoppt, ohne = zaehlen(bericht)
     # Was die Laufwache als auffaellig markiert, steht in ihren Zeilen mit !!
@@ -104,6 +122,13 @@ def main() -> int:
         warnungen.append("Laufwache gestoert")
     if not bericht_ok:
         warnungen.append("Sammelbericht gestoert")
+    # Die Wache gibt 1 zurueck, wenn ein Klon abweicht, und 2, wenn sie
+    # studien.json nicht erreicht. Beides gehoert in den Betreff, aber als
+    # verschiedene Saetze: Ein Rueckstand ist ein Befund, ein nicht
+    # erreichbarer Server ist keine Aussage.
+    if not klone_ok:
+        warnungen.append("Klone weichen ab"
+                         if "ACHTUNG" in klone else "Klon-Wache ohne Aussage")
     if fehlend:
         warnungen.append(f"{fehlend} Lauf/Laeufe fehlen")
     if ohne:
@@ -129,7 +154,8 @@ def main() -> int:
                  "und in Mailchimp auf Unschedule druecken.", ""]
 
     text = "\n".join(kopf + ["== Laufwache ==", wache, "",
-                             "== Was heute terminiert ist ==", bericht])
+                             "== Was heute terminiert ist ==", bericht, "",
+                             "== Portal-Klone auf diesem Rechner ==", klone])
     print(text)
 
     if ohne_mail:
