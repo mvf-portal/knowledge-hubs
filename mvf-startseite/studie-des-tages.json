@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-03",
+ "aufgenommen": "2026-12-04",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Extreme Temperaturen erhöhen Notaufnahmen um 6–8% in Deutschland",
-  "worum_es_geht": "Zeitreihenanalyse mit 26,6 Millionen Notaufnahmen 2013–2022 in Deutschland untersuchte die Auswirkungen extremer Kälte und Hitze auf Krankenhauseinweisungen und Risikofaktoren auf Kreisebene.",
-  "ergebnis": "Kälterisiko (RR 1,08, 95% KI 1,07–1,08) überstieg Hitzrisiko (1,06, 95% KI 1,06–1,07). Kälterisiko höher in ländlichen (1,10) vs. städtischen Landkreisen (1,05); Hitzrisiko höher in wärmeren (1,09) vs. kühleren Regionen (1,04). Bessere Gesundheits- und Grünflächenressourcen reduzierten Hitzrisiken.",
-  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte, AOK und WIdO; direkt anwendbar auf deutsches Versorgungssystem",
-  "autoren": "Rackow B et al.",
-  "zeitschrift": "Environ Res",
+  "titel": "Interprofessionelle Sozialisation in Hebammen- und Medizinausbildung",
+  "worum_es_geht": "Evaluación de ein interprofessionelles Seminar-Programm mit 598 Studierenden der Hebammenwissenschaft und Medizin zur Vorbereitung auf die Zusammenarbeit in der Geburtshilfe.",
+  "ergebnis": "Hebammen- und Medizinstudierende zeigten vergleichbar hohe interprofessionelle Sozialisationswerte (5,81 vs 5,87 auf einer Skala; keine signifikanten Unterschiede). Positive Prädiktoren waren vorherige IPE-Erfahrung (B=0,31, p<0,01), Seminar-Zufriedenheit (B=0,14, p<0,001) und wahrgenommene Vorbereitung auf interprofessionelle Zusammenarbeit (B=0,09, p<0,01).",
+  "uebertragbarkeit": "Deutsche Studie, Universitätsmedizin Hamburg-Eppendorf",
+  "autoren": "Agricola CJ et al.",
+  "zeitschrift": "GMS J Med Educ",
   "jahr": "2026",
-  "pmid": "43119197",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43119197/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43119197"
+  "pmid": "43129428",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43129428/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43129428"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43119197"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43129428"
  }
 }
