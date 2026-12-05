@@ -73,6 +73,40 @@ LAEUFE = [
     ("Genommedizin & Seltene Erkrankungen", "mvf-portal/genom-portal", "update-studies.yml"),
 ]
 
+# Hubs, die Studien holen, aber noch NICHT versenden, und mit eigenem Takt.
+#
+# Sie stehen nicht in LAEUFE, weil die Begruendung dieser Liste zwei Teile hat
+# ("die Wache prueft nur, was der Dirigent weckt, und der weckt nur, was
+# versenden soll") und bei diesen Hubs nur der erste gilt. Der Dirigent weckt
+# sie in einem eigenen Schritt mit nur_studien=true.
+#
+# ⚠ EIN TAKT, ZWEI STELLEN. Dieselbe Rechnung steht im Dirigenten als Shell
+# (.github/workflows/dirigent.yml, Schritt "Hubs mit eigenem Takt"). Das ist
+# derselbe bewusste Preis wie bei spuren_von_heute() daneben, und dagegen hilft
+# dasselbe: `py scripts/takt_probe.py` vergleicht beide Fassungen ueber ein
+# ganzes Jahr, Tag fuer Tag.
+#
+# ⚠ NICHT ueber die Kalenderwoche gerade/ungerade rechnen. 2026 hat eine KW 53,
+# und dann liegen zwischen dem 21.12.2026 (KW 52) und dem 11.01.2027 (KW 2)
+# DREI Wochen statt zwei. Gezaehlt wird in Tagen seit dem Anker, modulo Takt.
+# Der Anker ist der erste Lauf, Montag der 07.12.2026.
+ANKER_TAKT = dt.date(2026, 12, 7)
+LAEUFE_STUDIEN = [
+    # Name, Repo, Workflow, Takt in Tagen
+    ("Landmark-Studien", "mvf-portal/landmark-portal", "update-studies.yml", 14),
+]
+
+
+def takt_faellig(d: dt.date, takt: int) -> bool:
+    """Ist heute ein Lauftag? Tage seit dem Anker, teilbar durch den Takt."""
+    return (d - ANKER_TAKT).days % takt == 0
+
+
+def naechster_takttag(d: dt.date, takt: int) -> dt.date:
+    """Der naechste Lauftag nach d, d selbst nicht mitgerechnet."""
+    rest = (d - ANKER_TAKT).days % takt
+    return d + dt.timedelta(days=takt - rest if rest else takt)
+
 # Der Sammelbericht wird mitgeprueft - faellt er aus, faellt die einzige
 # taegliche Rueckmeldung ueber alle Hubs aus -, aber NICHT in derselben Runde
 # wie die Hubs. Er steht deshalb hier und nicht in LAEUFE.
@@ -415,7 +449,20 @@ def main() -> int:
 
     # Erst die Hubs, dann der Sammelbericht - und dazwischen wird gewartet.
     offen: list[tuple[str, str, str]] = []
-    for name, repo, workflow in LAEUFE:
+    # Hubs mit eigenem Takt kommen nur an ihren Tagen dazu. An den uebrigen
+    # sagt die Wache, warum sie schweigt: Eine Wache, die einen Hub einfach
+    # nicht nennt, ist nicht davon zu unterscheiden, dass sie ihn vergessen
+    # hat.
+    laeufe = list(LAEUFE)
+    for name, repo, workflow, takt in LAEUFE_STUDIEN:
+        if takt_faellig(jetzt.date(), takt):
+            laeufe.append((name, repo, workflow))
+        else:
+            zeilen.append(
+                f"-- {name}: heute nicht faellig (alle {takt} Tage, "
+                f"naechster Lauf "
+                f"{naechster_takttag(jetzt.date(), takt):%d.%m.%Y}).")
+    for name, repo, workflow in laeufe:
         zeile, ist_auffaellig, laeuft = pruefen(name, repo, workflow, heute,
                                                 a.trocken, wartend)
         zeilen.append(zeile)

@@ -66,6 +66,7 @@ PORTALE = [
     ("Kinder- und Jugendmedizin", "mvf-portal/kinder-portal"),
     ("Neurologie", "mvf-portal/neuro-portal"),
     ("Genommedizin & Seltene Erkrankungen", "mvf-portal/genom-portal"),
+    ("Landmark-Studien", "mvf-portal/landmark-portal"),
 ]
 # Portale, die in portale.json auf `bereit: false` stehen: gebaut und im Netz,
 # aber noch nicht scharfgeschaltet - sie fehlen bewusst in der Liste des
@@ -86,6 +87,7 @@ PORTALE = [
 # Zeile daneben auch nicht mehr auf.
 WARTEND = [
     # erzeugt aus portale.json von portale_pflegen.py - nicht von Hand aendern
+    "mvf-portal/landmark-portal",
 ]
 ROH = "https://raw.githubusercontent.com/{repo}/main/versand-status.json"
 ROH_ARCHIV = "https://raw.githubusercontent.com/{repo}/main/studien-archiv.json"

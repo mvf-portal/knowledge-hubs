@@ -16,6 +16,20 @@ Die Sammeldatei bleibt dagegen gleich gross, weil sie nur ein Fenster zeigt.
 Das Vollarchiv bleibt, wo es hingehoert: im jeweiligen Hub, wo der
 `<details>`-Ordner es ohnehin nachlaedt.
 
+**Das Feld `stand` ist KEIN Laufdatum.** Es ist die untere Grenze des
+Fensters, also `heute - (tage - 1)`. Steht dort der 18.11. und in `erzeugt`
+der 01.12., ist die Datei frisch und zeigt vierzehn Tage zurueck. Zweimal,
+am 13.11. und am 01.12.2026, hat eine andere Sitzung dieses Feld fuer einen
+stehengebliebenen Lauf gehalten und Alarm gemeldet. Wer wissen will, wann
+gebaut wurde, liest `erzeugt`.
+
+**Die Archive kommen ueber das Netz, nicht aus den lokalen Klonen.** `hole()`
+laedt sie von GitHub. Wer dagegen lokal in `Claude-Daten/*-portal` zaehlt,
+misst den Stand des letzten `git pull`. Am 01.12.2026 lagen dort 8.581
+Eintraege, live waren es 9.389, weil neunzehn von zwanzig Klonen seit dem
+24.11. nicht nachgezogen worden waren. Jede Zahl aus den Archiven braucht
+deshalb die Angabe, woher sie stammt.
+
 Aufruf:
     python scripts/studien_sammeln.py            # schreibt studien.json
     python scripts/studien_sammeln.py --tage 30
@@ -56,6 +70,7 @@ PORTALE = [
     ("Impfen & Prävention", "impfen.m-vf.de", "mvf-portal/impfen-portal"),
     ("Kardiologie", "kardio.m-vf.de", "mvf-portal/kardio-portal"),
     ("Kinder- und Jugendmedizin", "kinder.m-vf.de", "mvf-portal/kinder-portal"),
+    ("Landmark-Studien", "landmark.m-vf.de", "mvf-portal/landmark-portal"),
     ("Muskuloskelettale Erkrankungen", "muskel.m-vf.de", "mvf-portal/muskel-portal"),
     ("NCD/Chronische Krankheiten", "ncd.m-vf.de", "mvf-portal/ncd-portal"),
     ("Neurologie", "neuro.m-vf.de", "mvf-portal/neuro-portal"),

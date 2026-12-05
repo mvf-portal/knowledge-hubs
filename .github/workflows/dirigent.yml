@@ -51,6 +51,25 @@ env:
     onkologie-portal kardio-portal diabetes-portal
     auge-portal muskel-portal kinder-portal neuro-portal genom-portal
 
+  # Hubs, die Studien holen, aber noch NICHT versenden, mit eigenem Takt:
+  # Repo:Tage, durch Leerzeichen getrennt. Sie stehen NICHT in HUBS, weil der
+  # Schritt darunter sie immer mit nur_studien=true weckt.
+  #
+  # landmark steht in portal-vorlage/portale.json auf bereit: false, weil der
+  # Versand an zwei Dingen haengt, die nicht im Repo liegen: Levans
+  # INTERESSEN-Eintrag in anmeldung-zugang.php auf dem MVF-Server, und die
+  # Mailchimp-Gruppe. Dass letztere fehlt, steht in der Quelle selbst
+  # (MC_GRUPPE_FELD und MC_TAG_STUDIEN sind in landmark-portal/portal.json
+  # leer, MC_TAG_ID ist "0"). Sobald beides steht, wandert der Hub nach HUBS
+  # und die Zeile hier faellt weg.
+  #
+  # Zweiwochentakt, Peter am 05.12.2026. Gemessen am 03.12.2026: PubMed
+  # liefert fuer die 23 Blaetter dieses Zuschnitts 1.512 Arbeiten im Jahr,
+  # davon 553 tragende. Bei 26 Laeufen sind das 58,2 Kandidaten je Lauf fuer
+  # sechs Plaetze. Taeglich waeren es 5,8 Kandidaten fuer sechs Plaetze, der
+  # Hub muesste also nehmen, was da ist.
+  HUBS_TAKT: "landmark-portal:14"
+
 jobs:
   wecken:
     runs-on: ubuntu-latest
@@ -128,6 +147,53 @@ jobs:
           # Ein einzelner Ausfall darf die übrigen vierzehn nicht mitreißen; erst
           # wenn NICHTS lief, ist der Weckruf gescheitert.
           [ "$FEHLER" -lt 20 ]
+
+      # ⚠ EIN TAKT, ZWEI STELLEN. Dieselbe Rechnung steht als Python in
+      # scripts/laufwache.py (ANKER_TAKT, takt_faellig). Das ist derselbe
+      # bewusste Preis wie beim Spur-Kalender darueber: Die Wache soll nicht
+      # von diesem Workflow abhaengen. Dagegen hilft Nachmessen,
+      # `py scripts/takt_probe.py` vergleicht beide ueber ein ganzes Jahr.
+      #
+      # ⚠ NICHT ueber die Kalenderwoche gerade/ungerade. 2026 hat eine KW 53,
+      # und dann liegen zwischen dem 21.12.2026 (KW 52) und dem 11.01.2027
+      # (KW 2) DREI Wochen statt zwei. Gezaehlt wird in Tagen seit dem Anker.
+      #
+      # Ortszeit wie beim Spur-Kalender: Der Lauftag ist der deutsche. Erst
+      # das Berliner Datum feststellen, dann in UTC-Mitternacht umrechnen,
+      # sonst verschiebt die Sommerzeit die Differenz um eine Stunde und die
+      # Division durch 86400 schneidet einen Tag ab.
+      - name: Hubs mit eigenem Takt anstoßen
+        env:
+          GH_TOKEN: ${{ secrets.DIRIGENT_TOKEN }}
+        run: |
+          set -u
+          ANKER=2026-12-07
+          HEUTE=$(TZ=Europe/Berlin date +%F)
+          A=$(date -u -d "$ANKER" +%s)
+          H=$(date -u -d "$HEUTE" +%s)
+          TAGE=$(( (H - A) / 86400 ))
+          for EINTRAG in $HUBS_TAKT
+          do
+            REPO=${EINTRAG%%:*}
+            TAKT=${EINTRAG##*:}
+            if [ "$TAKT" -le 0 ]; then
+              echo "::error::$REPO hat Takt $TAKT - das kann nicht sein"
+              exit 1
+            fi
+            if [ "$((TAGE % TAKT))" -ne 0 ]; then
+              echo "$REPO: heute nicht fällig (Tag $TAGE seit $ANKER, Takt $TAKT)"
+              continue
+            fi
+            # IMMER nur_studien: Dieser Hub holt Studien und legt keine
+            # Kampagne an, solange er auf bereit: false steht.
+            if gh workflow run update-studies.yml -R "mvf-portal/$REPO" \
+                 -f nur_studien=true; then
+              echo "angestoßen: $REPO (Tag $TAGE, Takt $TAKT, nur Studien)"
+            else
+              echo "::error::$REPO ließ sich nicht anstoßen"
+              exit 1
+            fi
+          done
 
       # Der Sammelbericht liest die Statusdateien der Hubs. Er braucht Vorlauf,
       # deshalb erst nach einer Weile - die Hubs brauchen ein bis zwei Minuten.
