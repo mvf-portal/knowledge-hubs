@@ -22,6 +22,7 @@ ueberlebt hat.
     laufwache.py --trocken --ohne-mail   Ist heute jeder der 20 Hubs gelaufen?
     versand_bericht.py --trocken         Was wurde terminiert, was gestoppt?
     klon_wache.py --still --nachziehen   Klone holen, Rest melden
+    ../vf-landkarte/dachband_taeglich.py  Dach-Band bauen und ausliefern
 
 Die Kernaussage steht im BETREFF, nicht im Text. Peter liest sie unterwegs
 am Telefon, und dort sieht er oft nur die Betreffzeile.
@@ -110,6 +111,22 @@ def main() -> int:
                                ["scripts/klon_wache.py", "--still",
                                 "--nachziehen"])
 
+    # Vierte Pruefung seit 05.12.2026, und die einzige, die etwas
+    # VEROEFFENTLICHT. Zehn der dreizehn Zahlen im Dach-Band auf
+    # wissen.m-vf.de kommen aus Bestaenden, die es nur auf diesem Rechner
+    # gibt. Sie alterten, bis jemand die Kette von Hand aufrief, und am
+    # 03.12.2026 stand dort der Stand vom 2. November.
+    #
+    # ⚠ MUSS NACH DER KLON-WACHE LAUFEN. Die Kette liest die Hub-Klone,
+    # und die zieht die Wache eine Zeile hoeher nach. Umgekehrt baute sie
+    # das Band aus dem Stand von gestern.
+    #
+    # Gepusht wird nur, wenn der Fingerabdruck belegt, dass ausserhalb der
+    # Bandmarken kein Byte anders ist. Sonst bleibt alles liegen und
+    # dieser Schritt gibt 1 zurueck.
+    band, band_ok = pruefung("Dach-Band",
+                             ["../vf-landkarte/dachband_taeglich.py"])
+
     terminiert, gestoppt, ohne = zaehlen(bericht)
     # Was die Laufwache als auffaellig markiert, steht in ihren Zeilen mit !!
     # oder mit "KEIN Lauf". Beide Formen stammen aus pruefen() in laufwache.py.
@@ -129,6 +146,11 @@ def main() -> int:
     if not klone_ok:
         warnungen.append("Klone weichen ab"
                          if "ACHTUNG" in klone else "Klon-Wache ohne Aussage")
+    if not band_ok:
+        # Das Band steht dann auf dem Stand des letzten geglueckten Laufs,
+        # und sein sichtbares Standdatum sagt das auch. Gefaehrlich ist
+        # nicht der alte Stand, sondern dass niemand davon erfaehrt.
+        warnungen.append("Dach-Band nicht gebaut")
     if fehlend:
         warnungen.append(f"{fehlend} Lauf/Laeufe fehlen")
     if ohne:
@@ -155,7 +177,8 @@ def main() -> int:
 
     text = "\n".join(kopf + ["== Laufwache ==", wache, "",
                              "== Was heute terminiert ist ==", bericht, "",
-                             "== Portal-Klone auf diesem Rechner ==", klone])
+                             "== Portal-Klone auf diesem Rechner ==", klone,
+                             "", "== Dach-Band auf wissen.m-vf.de ==", band])
     print(text)
 
     if ohne_mail:
