@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-04",
+ "aufgenommen": "2026-12-05",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Interprofessionelle Sozialisation in Hebammen- und Medizinausbildung",
-  "worum_es_geht": "Evaluación de ein interprofessionelles Seminar-Programm mit 598 Studierenden der Hebammenwissenschaft und Medizin zur Vorbereitung auf die Zusammenarbeit in der Geburtshilfe.",
-  "ergebnis": "Hebammen- und Medizinstudierende zeigten vergleichbar hohe interprofessionelle Sozialisationswerte (5,81 vs 5,87 auf einer Skala; keine signifikanten Unterschiede). Positive Prädiktoren waren vorherige IPE-Erfahrung (B=0,31, p<0,01), Seminar-Zufriedenheit (B=0,14, p<0,001) und wahrgenommene Vorbereitung auf interprofessionelle Zusammenarbeit (B=0,09, p<0,01).",
-  "uebertragbarkeit": "Deutsche Studie, Universitätsmedizin Hamburg-Eppendorf",
-  "autoren": "Agricola CJ et al.",
-  "zeitschrift": "GMS J Med Educ",
+  "titel": "Value-Based Healthcare in niederländischen Krankenhäusern: Adaptation und lokale Umdeutung",
+  "worum_es_geht": "Qualitative Fallstudie zu Implementierung von VBHC-Konzept in vier niederländischen Krankenhäusern mit Analyse der Anpassungsprozesse an lokale Strukturen und professionelle Dynamiken.",
+  "ergebnis": "Mismatch zwischen VBHC-Annahmen und niederländischer Realität: Krankenhäuser adaptieren Konzept grundlegend – statt Outcomes-Kosten-Fokus entwickelt sich patient-zentriertes Shared Decision Making. Ärzte und Pflegekräfte als informelle Führungskräfte erhalten jedoch begrenzte Ressourcen und Mandate, was zur signifikanten Neuinterpretation führt.",
+  "uebertragbarkeit": "Niederlande, vergleichbares Sozialversicherungssystem; Erkenntnisse zu Implementierungsbarrieren direkt anwendbar",
+  "autoren": "Scholten GRM et al.",
+  "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43129428",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43129428/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43129428"
+  "pmid": "43133488",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43133488/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43133488"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43129428"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43133488"
  }
 }
