@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-05",
+ "aufgenommen": "2026-12-06",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Value-Based Healthcare in niederländischen Krankenhäusern: Adaptation und lokale Umdeutung",
-  "worum_es_geht": "Qualitative Fallstudie zu Implementierung von VBHC-Konzept in vier niederländischen Krankenhäusern mit Analyse der Anpassungsprozesse an lokale Strukturen und professionelle Dynamiken.",
-  "ergebnis": "Mismatch zwischen VBHC-Annahmen und niederländischer Realität: Krankenhäuser adaptieren Konzept grundlegend – statt Outcomes-Kosten-Fokus entwickelt sich patient-zentriertes Shared Decision Making. Ärzte und Pflegekräfte als informelle Führungskräfte erhalten jedoch begrenzte Ressourcen und Mandate, was zur signifikanten Neuinterpretation führt.",
-  "uebertragbarkeit": "Niederlande, vergleichbares Sozialversicherungssystem; Erkenntnisse zu Implementierungsbarrieren direkt anwendbar",
-  "autoren": "Scholten GRM et al.",
-  "zeitschrift": "BMC Health Serv Res",
+  "titel": "Mundhygiene-Wissen bei Kopf-Hals-Krebspatienten nach Bestrahlung: sehr niedrig",
+  "worum_es_geht": "Deutsche Querschnittsstudie untersuchte Mundhygiene-Gesundheitskompetenz (oral health literacy) bei Patienten mit Kopf-Hals-Krebs nach Strahlentherapie und assoziierte Faktoren.",
+  "ergebnis": "Von 262 angesprochenen Patienten nahmen 113 teil (43%, mittleres Alter 68 Jahre, 74% männlich). Mittleres Oral Health Knowledge (OHK) betrug 33,9 (SD 20,7) auf einer Skala 0–100 – eines der niedrigsten berichteten. Höhere Schulbildung (>10 Jahre) war mit +21,16 Punkten höherem OHK assoziiert (p<0,001), ebenso Erhalt von Mundgesundheitsinformation (+10,05 Punkte, p=0,01). Zahn- oder Kieferprobleme waren nicht signifikant mit OHK assoziiert.",
+  "uebertragbarkeit": "Deutschland, Universitätsklinikum Kiel; direkt auf deutsches Versorgungssystem übertragbar",
+  "autoren": "Peters M et al.",
+  "zeitschrift": "Support Care Cancer",
   "jahr": "2026",
-  "pmid": "43133488",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43133488/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43133488"
+  "pmid": "43132957",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132957/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43132957"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43133488"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43132957"
  }
 }
