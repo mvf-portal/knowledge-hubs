@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-06",
+ "aufgenommen": "2026-12-07",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Mundhygiene-Wissen bei Kopf-Hals-Krebspatienten nach Bestrahlung: sehr niedrig",
-  "worum_es_geht": "Deutsche Querschnittsstudie untersuchte Mundhygiene-Gesundheitskompetenz (oral health literacy) bei Patienten mit Kopf-Hals-Krebs nach Strahlentherapie und assoziierte Faktoren.",
-  "ergebnis": "Von 262 angesprochenen Patienten nahmen 113 teil (43%, mittleres Alter 68 Jahre, 74% männlich). Mittleres Oral Health Knowledge (OHK) betrug 33,9 (SD 20,7) auf einer Skala 0–100 – eines der niedrigsten berichteten. Höhere Schulbildung (>10 Jahre) war mit +21,16 Punkten höherem OHK assoziiert (p<0,001), ebenso Erhalt von Mundgesundheitsinformation (+10,05 Punkte, p=0,01). Zahn- oder Kieferprobleme waren nicht signifikant mit OHK assoziiert.",
-  "uebertragbarkeit": "Deutschland, Universitätsklinikum Kiel; direkt auf deutsches Versorgungssystem übertragbar",
-  "autoren": "Peters M et al.",
-  "zeitschrift": "Support Care Cancer",
+  "titel": "COVID-19-Impfhesitanz bei Menschen mit türkischem Migrationshintergrund",
+  "worum_es_geht": "Qualitative Studie mit 18 semi-strukturierten Interviews zu COVID-19-Impfhaltungen und Hesitanz bei Personen mit türkischem Migrationshintergrund in München.",
+  "ergebnis": "Alle Teilnehmer waren geimpft, berichteten aber von initialer Hesitanz. Impfentscheidungen wurden durch Vertrauen in Institutionen, Informationsumgebungen, familiäre Beziehungen und Faktoren wie Familien-Solidarität und soziale Verantwortung geprägt; hohe Non-Partizipationsrate (119/137) deutet auf selektive Stichprobe hin.",
+  "uebertragbarkeit": "Deutschland (München), Routinedaten; Erkenntnisse zu Vertrauen und Kommunikation bei Impfhesitanz in Migrationsgruppen direkt anwendbar.",
+  "autoren": "Aktürk Z et al.",
+  "zeitschrift": "BMC Public Health",
   "jahr": "2026",
-  "pmid": "43132957",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43132957/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43132957"
+  "pmid": "43143550",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43143550/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43143550"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43132957"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43143550"
  }
 }
