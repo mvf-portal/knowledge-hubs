@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-07",
+ "aufgenommen": "2026-12-08",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "COVID-19-Impfhesitanz bei Menschen mit türkischem Migrationshintergrund",
-  "worum_es_geht": "Qualitative Studie mit 18 semi-strukturierten Interviews zu COVID-19-Impfhaltungen und Hesitanz bei Personen mit türkischem Migrationshintergrund in München.",
-  "ergebnis": "Alle Teilnehmer waren geimpft, berichteten aber von initialer Hesitanz. Impfentscheidungen wurden durch Vertrauen in Institutionen, Informationsumgebungen, familiäre Beziehungen und Faktoren wie Familien-Solidarität und soziale Verantwortung geprägt; hohe Non-Partizipationsrate (119/137) deutet auf selektive Stichprobe hin.",
-  "uebertragbarkeit": "Deutschland (München), Routinedaten; Erkenntnisse zu Vertrauen und Kommunikation bei Impfhesitanz in Migrationsgruppen direkt anwendbar.",
-  "autoren": "Aktürk Z et al.",
-  "zeitschrift": "BMC Public Health",
+  "titel": "Interoperabilität Digitaler Gesundheitsanwendungen (DiGA) in Deutschland",
+  "worum_es_geht": "Analyse von 10 DiGA (Januar 2025–Juni 2026) zur Bewertung des Standes der Interoperabilität, Integration mit ePA und Sekundärdatennutzung.",
+  "ergebnis": "MIO DiGA Toolkit breit als Standard etabliert; internationale Standards LOINC und SNOMED CT konsistent genutzt. Lücken bleiben bei Nutzungsdaten, Tagebuchformaten, Gamification und technischen Metadaten (oft proprietäre Erweiterungen). DiGA-Daten in ePA eröffnen Potenziale für Versorgungsforschung und Evidenzgenerierung.",
+  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte; unmittelbar übertragbar",
+  "autoren": "Weber S et al.",
+  "zeitschrift": "Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz",
   "jahr": "2026",
-  "pmid": "43143550",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43143550/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43143550"
+  "pmid": "43147273",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43147273/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43147273"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43143550"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43147273"
  }
 }
