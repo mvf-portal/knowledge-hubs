@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-08",
+ "aufgenommen": "2026-12-09",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Interoperabilität Digitaler Gesundheitsanwendungen (DiGA) in Deutschland",
-  "worum_es_geht": "Analyse von 10 DiGA (Januar 2025–Juni 2026) zur Bewertung des Standes der Interoperabilität, Integration mit ePA und Sekundärdatennutzung.",
-  "ergebnis": "MIO DiGA Toolkit breit als Standard etabliert; internationale Standards LOINC und SNOMED CT konsistent genutzt. Lücken bleiben bei Nutzungsdaten, Tagebuchformaten, Gamification und technischen Metadaten (oft proprietäre Erweiterungen). DiGA-Daten in ePA eröffnen Potenziale für Versorgungsforschung und Evidenzgenerierung.",
-  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte; unmittelbar übertragbar",
-  "autoren": "Weber S et al.",
-  "zeitschrift": "Bundesgesundheitsblatt Gesundheitsforschung Gesundheitsschutz",
+  "titel": "Steigende Arbeitsbelastung bei Hebammen in Bayern",
+  "worum_es_geht": "Eine retrospektive Querschnittsanalyse der HELPER-Erhebung (Workflow-Monitoring-Studie) untersuchte Veränderungen der subjektiven Arbeitsbelastung bei Hebammen in Bayern zwischen 2017 und 2022 und assoziierte Faktoren.",
+  "ergebnis": "Von 696 Hebammen berichteten 59,1 % (411) eine Zunahme der Arbeitsbelastung. In der adjustierten Analyse waren höhere Arbeitsstunden, Arbeiten über Preferenz hinaus, höhere Ausbildung, niedrigere Work-Life-Balance-Zufriedenheit und schlechtere Eigengesundheit mit erhöhter Arbeitsbelastung assoziiert (jeweils p<0,05). Alter, Kinder und Pflegeverantwortung zeigten keine signifikante Assoziation; Arbeitsmodell (freiberuflich/angestellt) hatte gemischte Ergebnisse.",
+  "uebertragbarkeit": "Deutsche Routinedaten aus Bayern, gesetzlich versicherte Hebammen",
+  "autoren": "Sponsel S et al.",
+  "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43147273",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43147273/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43147273"
+  "pmid": "43150080",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43150080/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43150080"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43147273"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43150080"
  }
 }
