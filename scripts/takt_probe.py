@@ -66,12 +66,10 @@ def shell_regel(text: str) -> tuple[str, int]:
     anker = m.group(1)
     if "/ 86400" not in text:
         raise SystemExit("ABBRUCH: die Tagesrechnung /86400 fehlt im yml")
-    m2 = re.search(r'HUBS_TAKT:\s*"([^"]+)"', text)
+    m2 = re.search(r'HUBS_TAKT:\s*"([^"]*)"', text)
     if not m2:
         raise SystemExit("ABBRUCH: HUBS_TAKT steht nicht in dirigent.yml")
     takte = {e.split(":")[0]: int(e.split(":")[1]) for e in m2.group(1).split()}
-    if not takte:
-        raise SystemExit("ABBRUCH: HUBS_TAKT ist leer")
     return anker, takte
 
 
@@ -137,6 +135,14 @@ def main() -> int:
         print("  Dirigent: %s" % takte)
         return 1
     print("  Listen stimmen ueberein.\n")
+
+    # Kein Hub mit eigenem Takt: nichts zu pruefen, und das ist kein Fehler.
+    # Der Vergleich darueber hat schon sichergestellt, dass auch die Wache
+    # leer ist. Leer darf HUBS_TAKT sein, fehlen darf die Zeile nicht, denn
+    # der Dirigent laeuft mit set -u. Seit 10.12.2026 der Normalfall.
+    if not takte:
+        print("Kein Hub mit eigenem Takt. Beide Listen leer, nichts zu pruefen.")
+        return 0
 
     heute = dt.date.today()
     tage = [heute + dt.timedelta(days=i) for i in range(a.tage)]

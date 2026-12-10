@@ -68,7 +68,19 @@ env:
   # davon 553 tragende. Bei 26 Laeufen sind das 58,2 Kandidaten je Lauf fuer
   # sechs Plaetze. Taeglich waeren es 5,8 Kandidaten fuer sechs Plaetze, der
   # Hub muesste also nehmen, was da ist.
-  HUBS_TAKT: "landmark-portal:14"
+  #
+  # LEER SEIT 10.12.2026, auf Peters Wort. Er hatte das Portal am
+  # 05.12.2026 zurueckgestellt ("stopp. wir stellen das Portal erst mal
+  # zurueck, ich muss mehr Zeit haben, mich damit zu befassen"), und der
+  # Eintrag hier haette es ab dem 21.12.2026 alle 14 Tage geweckt. Der Hub
+  # hat keinen eigenen Zeitplan, sein letzter Lauf am 07.12.2026 war ein
+  # Handstart. Ohne diese Zeile steht er still, und das ist gewollt.
+  #
+  # Die Variable bleibt gesetzt, nur leer. Entfernt man sie ganz, bricht
+  # der Schritt unten an "for EINTRAG in $HUBS_TAKT" ab, weil set -u eine
+  # ungesetzte Variable nicht zulaesst. Leer gesetzt laeuft die Schleife
+  # null Durchgaenge, gemessen am 10.12.2026.
+  HUBS_TAKT: ""
 
 jobs:
   wecken:

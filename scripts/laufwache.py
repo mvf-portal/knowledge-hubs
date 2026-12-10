@@ -91,9 +91,13 @@ LAEUFE = [
 # DREI Wochen statt zwei. Gezaehlt wird in Tagen seit dem Anker, modulo Takt.
 # Der Anker ist der erste Lauf, Montag der 07.12.2026.
 ANKER_TAKT = dt.date(2026, 12, 7)
-LAEUFE_STUDIEN = [
+LAEUFE_STUDIEN: list[tuple[str, str, str, int]] = [
     # Name, Repo, Workflow, Takt in Tagen
-    ("Landmark-Studien", "mvf-portal/landmark-portal", "update-studies.yml", 14),
+    #
+    # LEER SEIT 10.12.2026. Landmark-Studien stand hier vom 05.12. an mit
+    # Takt 14. Peter hatte das Portal am 05.12.2026 zurueckgestellt, der
+    # Eintrag ist deshalb heraus. Dieselbe Entscheidung wie HUBS_TAKT im
+    # Dirigenten, und beide muessen gleich bleiben. Das prueft takt_probe.py.
 ]
 
 
