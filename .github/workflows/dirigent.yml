@@ -205,7 +205,25 @@ jobs:
       - name: Warten, bis die Hubs durch sind
         # Seit 13.11.2026 zwanzig Hubs: Der letzte startet gut sechs Minuten nach
         # dem ersten, die Wartezeit gilt weiter ihm.
-        run: sleep 240
+        #
+        # Seit 10.12.2026 acht Minuten statt vier. Vier Minuten decken den Lauf
+        # des Hubs ab. Die Auslieferung decken sie nicht: studien_sammeln.py holt
+        # die Archive von raw.githubusercontent.com, und das liefert aus einem
+        # Zwischenspeicher mit Cache-Control max-age=300, den ein no-cache im
+        # Abruf nicht umgeht (gemessen am 10.12.2026, Source-Age 288).
+        #
+        # Der Fall: genom-portal pushte am 10.12.2026 um 04:28:37, der
+        # Sammelbericht startete um 04:31:04 und bekam den Stand von 04:02. Die
+        # Sammeldatei meldete 167 Studien, ausgeliefert waren 172, und die
+        # Klonwache las daraus 5 NICHT GEPUSHT. Es traf genom, weil dieser Hub
+        # zuletzt geweckt wird und mit 102 Sekunden zugleich den laengsten Lauf
+        # hat. Gemessene Laufzeiten der anderen an dem Tag: 38 bis 68 Sekunden.
+        #
+        # Gerechnet: 102 Sekunden Lauf plus 300 Sekunden Zwischenspeicher sind
+        # 402. 480 lassen 78 Sekunden Reserve. Das Repo ist oeffentlich, die
+        # Actions-Minuten kosten nichts, und der Versand um 10:00 Ortszeit
+        # bleibt unberuehrt.
+        run: sleep 480
 
       - name: Sammelbericht anstoßen
         env:
@@ -258,9 +276,10 @@ jobs:
 
       # Die Tagesausgabe muss durch sein: Sie committet studien-archiv.json,
       # und daraus waehlt die Wochen- oder Monatsausgabe. Der Job `wecken` hat
-      # beim Start hier bereits rund zehn Minuten verbraucht (Staffelung plus
-      # die vier Minuten vor dem Sammelbericht); zwanzig weitere reichen auch
-      # dem langsamsten Hub.
+      # beim Start hier bereits rund vierzehn Minuten verbraucht: gut sechs fuer
+      # die Staffelung der zwanzig Hubs und acht vor dem Sammelbericht, seit
+      # dem 10.12.2026 acht statt vier. Zwanzig weitere reichen auch dem
+      # langsamsten Hub.
       - name: Warten, bis die Tagesausgabe durch ist
         if: steps.kalender.outputs.spuren != ''
         run: sleep 1200
