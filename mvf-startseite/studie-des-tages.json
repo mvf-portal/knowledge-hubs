@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-09",
+ "aufgenommen": "2026-12-10",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Steigende Arbeitsbelastung bei Hebammen in Bayern",
-  "worum_es_geht": "Eine retrospektive Querschnittsanalyse der HELPER-Erhebung (Workflow-Monitoring-Studie) untersuchte Veränderungen der subjektiven Arbeitsbelastung bei Hebammen in Bayern zwischen 2017 und 2022 und assoziierte Faktoren.",
-  "ergebnis": "Von 696 Hebammen berichteten 59,1 % (411) eine Zunahme der Arbeitsbelastung. In der adjustierten Analyse waren höhere Arbeitsstunden, Arbeiten über Preferenz hinaus, höhere Ausbildung, niedrigere Work-Life-Balance-Zufriedenheit und schlechtere Eigengesundheit mit erhöhter Arbeitsbelastung assoziiert (jeweils p<0,05). Alter, Kinder und Pflegeverantwortung zeigten keine signifikante Assoziation; Arbeitsmodell (freiberuflich/angestellt) hatte gemischte Ergebnisse.",
-  "uebertragbarkeit": "Deutsche Routinedaten aus Bayern, gesetzlich versicherte Hebammen",
-  "autoren": "Sponsel S et al.",
+  "titel": "Bundled Payment für Hüft- und Knieoperationen in Niederlanden: Effekte auf Kosten und Komplikationen",
+  "worum_es_geht": "Unterschied-in-Unterschiede-Analyse der Auswirkungen eines niederländischen Pauschalvergütungsprogramms für Hüft- und Knieersatzoperationen auf Ausgaben und Versorgungsergebnisse.",
+  "ergebnis": "Ausgaben pro Fall sanken um durchschnittlich 268 € pro Quartal (3 % Reduktion, p=0,039); Komplikationsrate unverändert (OR 1,01, p=0,951); THKR-Fallzahlen stiegen leicht an (OR 1,09, p=0,013).",
+  "uebertragbarkeit": "Niederlande mit Sozialversicherungssystem vergleichbar Deutschland",
+  "autoren": "Gigengack T et al.",
   "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43150080",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43150080/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43150080"
+  "pmid": "43155741",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155741/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43155741"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43150080"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43155741"
  }
 }
