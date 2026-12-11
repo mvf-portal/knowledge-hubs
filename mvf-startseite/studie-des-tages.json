@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-11",
+ "aufgenommen": "2026-12-12",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Überlebensvorteil in zertifizierten gynäkologischen Krebszentren",
-  "worum_es_geht": "Kohortenstudie mit 10.596 Patientinnen aus GKV-Daten und 3.468 aus Krebsregistern zur Überlebensprognose bei Zervixkarzinom nach Behandlung in zertifizierten vs. nicht zertifizierten Zentren 2009–2017.",
-  "ergebnis": "5-Jahres-Gesamtüberleben: 59,1 % (zertifiziert) vs. 53,3 % (nicht zertifiziert) nach GKV-Daten; 61,6 % vs. 53,2 % nach Krebsregister-Daten (Log-Rank p < 0,001). Hazard Ratio 0,839 (GKV, 95%-KI 0,757–0,930, p = 0,001) bzw. 0,741 (Register, 95%-KI 0,634–0,865, p < 0,001).",
-  "uebertragbarkeit": "Deutsche Daten, GKV und klinische Krebsregister, direkt übertragbar",
-  "autoren": "Hansinger J et al.",
-  "zeitschrift": "Geburtshilfe Frauenheilkd",
+  "titel": "Langzeitergebnisse Risankizumab vs. andere Biologika bei Psoriasis: deutsche Versorgungsdaten",
+  "worum_es_geht": "Prospektive nicht-interventionelle Beobachtungsstudie in Deutschland mit 671 Patienten mit mittelschwerer bis schwerer Psoriasis, die Risankizumab (n=455) oder andere Biologika (n=216) über bis zu 37 Monate erhielten.",
+  "ergebnis": "DLQI 0/1 bei Monat 37 in der Propensity-Score-matched-Population: 65,9% mit Risankizumab vs. 49,6% mit anderen Biologika (p=0,0098). PASI 90 bei Monat 4: 51,3% vs. 44,3% (p=0,1028, nicht signifikant), aber bei Monat 37 beibehalten: 44,1% vs. 30,9% (p=0,0066). Kumulative Wahrscheinlichkeit Therapiewechsel bis Monat 37: 0,18 vs. 0,30 (Log-Rank p=0,0001). Verbesserungen in Stigmatisierung, Angst und Selbstwertgefühl in beiden Gruppen.",
+  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte; hohe Übertragbarkeit auf deutsches System",
+  "autoren": "Staubach P et al.",
+  "zeitschrift": "Psoriasis (Auckl)",
   "jahr": "2026",
-  "pmid": "43164054",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43164054/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43164054"
+  "pmid": "43169918",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43169918/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43169918"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43164054"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43169918"
  }
 }
