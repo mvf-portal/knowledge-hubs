@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-10",
+ "aufgenommen": "2026-12-11",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Bundled Payment für Hüft- und Knieoperationen in Niederlanden: Effekte auf Kosten und Komplikationen",
-  "worum_es_geht": "Unterschied-in-Unterschiede-Analyse der Auswirkungen eines niederländischen Pauschalvergütungsprogramms für Hüft- und Knieersatzoperationen auf Ausgaben und Versorgungsergebnisse.",
-  "ergebnis": "Ausgaben pro Fall sanken um durchschnittlich 268 € pro Quartal (3 % Reduktion, p=0,039); Komplikationsrate unverändert (OR 1,01, p=0,951); THKR-Fallzahlen stiegen leicht an (OR 1,09, p=0,013).",
-  "uebertragbarkeit": "Niederlande mit Sozialversicherungssystem vergleichbar Deutschland",
-  "autoren": "Gigengack T et al.",
-  "zeitschrift": "BMC Health Serv Res",
+  "titel": "Überlebensvorteil in zertifizierten gynäkologischen Krebszentren",
+  "worum_es_geht": "Kohortenstudie mit 10.596 Patientinnen aus GKV-Daten und 3.468 aus Krebsregistern zur Überlebensprognose bei Zervixkarzinom nach Behandlung in zertifizierten vs. nicht zertifizierten Zentren 2009–2017.",
+  "ergebnis": "5-Jahres-Gesamtüberleben: 59,1 % (zertifiziert) vs. 53,3 % (nicht zertifiziert) nach GKV-Daten; 61,6 % vs. 53,2 % nach Krebsregister-Daten (Log-Rank p < 0,001). Hazard Ratio 0,839 (GKV, 95%-KI 0,757–0,930, p = 0,001) bzw. 0,741 (Register, 95%-KI 0,634–0,865, p < 0,001).",
+  "uebertragbarkeit": "Deutsche Daten, GKV und klinische Krebsregister, direkt übertragbar",
+  "autoren": "Hansinger J et al.",
+  "zeitschrift": "Geburtshilfe Frauenheilkd",
   "jahr": "2026",
-  "pmid": "43155741",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43155741/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43155741"
+  "pmid": "43164054",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43164054/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43164054"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43155741"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43164054"
  }
 }
