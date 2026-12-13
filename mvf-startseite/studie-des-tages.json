@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-12",
+ "aufgenommen": "2026-12-13",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Langzeitergebnisse Risankizumab vs. andere Biologika bei Psoriasis: deutsche Versorgungsdaten",
-  "worum_es_geht": "Prospektive nicht-interventionelle Beobachtungsstudie in Deutschland mit 671 Patienten mit mittelschwerer bis schwerer Psoriasis, die Risankizumab (n=455) oder andere Biologika (n=216) über bis zu 37 Monate erhielten.",
-  "ergebnis": "DLQI 0/1 bei Monat 37 in der Propensity-Score-matched-Population: 65,9% mit Risankizumab vs. 49,6% mit anderen Biologika (p=0,0098). PASI 90 bei Monat 4: 51,3% vs. 44,3% (p=0,1028, nicht signifikant), aber bei Monat 37 beibehalten: 44,1% vs. 30,9% (p=0,0066). Kumulative Wahrscheinlichkeit Therapiewechsel bis Monat 37: 0,18 vs. 0,30 (Log-Rank p=0,0001). Verbesserungen in Stigmatisierung, Angst und Selbstwertgefühl in beiden Gruppen.",
-  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte; hohe Übertragbarkeit auf deutsches System",
-  "autoren": "Staubach P et al.",
-  "zeitschrift": "Psoriasis (Auckl)",
+  "titel": "Sprachlich-funktionale Adaptation statt reiner Übersetzung in bilingualen Versorgungssettings",
+  "worum_es_geht": "Konzeptueller Beitrag zu linguistischer Anpassung von Interventionen in zweisprachigen Kontexten, mit Fokus auf Code-Switching und Translanguaging.",
+  "ergebnis": "Theoretisches Modell mit drei Ansätzen: Functional Code-Switching, Translanguaging und Plurilingual Design können linguistische Reibung reduzieren, wahrgenommene Passung erhöhen und relationale Sicherheit stärken. Sprache ist nicht nur Kanal, sondern gestaltet aktiv Interpretation und Bedeutungskonstruktion.",
+  "uebertragbarkeit": "Systemunabhängig: Implementierungswissenschaft, Adaptationsmethoden universal anwendbar",
+  "autoren": "Zapata JP et al.",
+  "zeitschrift": "Implement Sci Commun",
   "jahr": "2026",
-  "pmid": "43169918",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43169918/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43169918"
+  "pmid": "43173470",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43173470/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43173470"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43169918"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43173470"
  }
 }
