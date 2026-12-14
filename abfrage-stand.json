@@ -2,104 +2,109 @@
  "_": "Trefferzahl jeder Hub-Abfrage ueber die letzten 365 Tage, woechentlich von abfrage_wache.py fortgeschrieben.",
  "hubs": {
   "mvf-portal/versorgungsforschung-portal": {
-   "datum": "2026-12-07",
-   "treffer": 7446,
-   "pro_tag": 20.4
+   "datum": "2026-12-14",
+   "treffer": 7504,
+   "pro_tag": 20.6
   },
   "mvf-portal/klima-gesundheit-portal": {
-   "datum": "2026-12-07",
-   "treffer": 4721,
-   "pro_tag": 12.9
+   "datum": "2026-12-14",
+   "treffer": 4749,
+   "pro_tag": 13.0
   },
   "mvf-portal/ki-gesundheit-portal": {
-   "datum": "2026-12-07",
-   "treffer": 31792,
-   "pro_tag": 87.1
+   "datum": "2026-12-14",
+   "treffer": 32170,
+   "pro_tag": 88.1
   },
   "mvf-portal/pflege-portal": {
-   "datum": "2026-12-07",
-   "treffer": 15853,
-   "pro_tag": 43.4
+   "datum": "2026-12-14",
+   "treffer": 16091,
+   "pro_tag": 44.1
   },
   "mvf-portal/longevity-portal": {
-   "datum": "2026-12-07",
-   "treffer": 7371,
-   "pro_tag": 20.2
+   "datum": "2026-12-14",
+   "treffer": 7508,
+   "pro_tag": 20.6
   },
   "mvf-portal/healthliteracy-portal": {
-   "datum": "2026-12-07",
-   "treffer": 4561,
-   "pro_tag": 12.5
+   "datum": "2026-12-14",
+   "treffer": 4624,
+   "pro_tag": 12.7
   },
   "mvf-portal/impfen-portal": {
-   "datum": "2026-12-07",
-   "treffer": 6821,
-   "pro_tag": 18.7
+   "datum": "2026-12-14",
+   "treffer": 6883,
+   "pro_tag": 18.9
   },
   "mvf-portal/ncd-portal": {
-   "datum": "2026-12-07",
-   "treffer": 10506,
-   "pro_tag": 28.8
+   "datum": "2026-12-14",
+   "treffer": 10600,
+   "pro_tag": 29.0
   },
   "mvf-portal/gender-portal": {
-   "datum": "2026-12-07",
-   "treffer": 5558,
-   "pro_tag": 15.2
+   "datum": "2026-12-14",
+   "treffer": 5632,
+   "pro_tag": 15.4
   },
   "mvf-portal/adipositas-portal": {
-   "datum": "2026-12-07",
-   "treffer": 11775,
-   "pro_tag": 32.3
+   "datum": "2026-12-14",
+   "treffer": 11922,
+   "pro_tag": 32.7
   },
   "mvf-portal/safety-portal": {
-   "datum": "2026-12-07",
-   "treffer": 11534,
-   "pro_tag": 31.6
+   "datum": "2026-12-14",
+   "treffer": 11659,
+   "pro_tag": 31.9
   },
   "mvf-portal/mental-portal": {
-   "datum": "2026-12-07",
-   "treffer": 10421,
-   "pro_tag": 28.6
+   "datum": "2026-12-14",
+   "treffer": 10553,
+   "pro_tag": 28.9
   },
   "mvf-portal/onkologie-portal": {
-   "datum": "2026-12-07",
-   "treffer": 7115,
-   "pro_tag": 19.5
+   "datum": "2026-12-14",
+   "treffer": 7193,
+   "pro_tag": 19.7
   },
   "mvf-portal/kardio-portal": {
-   "datum": "2026-12-07",
-   "treffer": 8039,
-   "pro_tag": 22.0
+   "datum": "2026-12-14",
+   "treffer": 8102,
+   "pro_tag": 22.2
   },
   "mvf-portal/diabetes-portal": {
-   "datum": "2026-12-07",
-   "treffer": 5114,
-   "pro_tag": 14.0
+   "datum": "2026-12-14",
+   "treffer": 5179,
+   "pro_tag": 14.2
   },
   "mvf-portal/auge-portal": {
-   "datum": "2026-12-07",
-   "treffer": 19598,
-   "pro_tag": 53.7
+   "datum": "2026-12-14",
+   "treffer": 19838,
+   "pro_tag": 54.4
   },
   "mvf-portal/muskel-portal": {
-   "datum": "2026-12-07",
-   "treffer": 28107,
-   "pro_tag": 77.0
+   "datum": "2026-12-14",
+   "treffer": 28409,
+   "pro_tag": 77.8
   },
   "mvf-portal/kinder-portal": {
-   "datum": "2026-12-07",
-   "treffer": 20310,
-   "pro_tag": 55.6
+   "datum": "2026-12-14",
+   "treffer": 20554,
+   "pro_tag": 56.3
   },
   "mvf-portal/neuro-portal": {
-   "datum": "2026-12-07",
-   "treffer": 22205,
-   "pro_tag": 60.8
+   "datum": "2026-12-14",
+   "treffer": 22475,
+   "pro_tag": 61.6
   },
   "mvf-portal/genom-portal": {
-   "datum": "2026-12-07",
-   "treffer": 9027,
-   "pro_tag": 24.7
+   "datum": "2026-12-14",
+   "treffer": 9125,
+   "pro_tag": 25.0
+  },
+  "mvf-portal/landmark-portal": {
+   "datum": "2026-12-14",
+   "treffer": 1469,
+   "pro_tag": 4.0
   }
  }
 }
