@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-14",
+ "aufgenommen": "2026-12-15",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Erhebliche Variabilität in der Beckenbodenversorgung in niederländischen Krankenhäusern",
-  "worum_es_geht": "Querschnittsstudie in 90 Behandlungskombinationen mittels Leitlinienanalyse, Spezialistenerwartungen und nationalen Abrechnungsdaten in niederländischen Kliniken.",
-  "ergebnis": "Starke Variabilität bei Diagnostik (Coefficient of Variation 0,4-2,7, Treatment Rate Ratio 5,1-94,7) und Chirurgie (0,6-2,9, TRR 4,0-33,9); 54% der 90 Kombinationen ohne Leitlinienempfehlung; für Stress- und Urge-Inkontinenz mit klaren Guidelines weniger Variation; Spezialistenprognosen für Volumen akkurat, für Variation ungenau.",
-  "uebertragbarkeit": "Niederlande, Sozialversicherungssystem wie Deutschland; Variationsanalyse und Guideline-Impact direkt anwendbar",
-  "autoren": "Loop SJLM et al.",
+  "titel": "Schulung von Kliniker-Teams zur kontextualisierten Versorgung bei schwerer Erkrankung",
+  "worum_es_geht": "Gemischte Methoden-Evaluationsstudie der Effektivität und Kosteneffektivität einer Teamschulung zur Verbesserung der kontextualisierten Versorgung bei schwerer Erkrankung.",
+  "ergebnis": "81 Fachleute beteiligt; 87,7% besuchten beide Schulungssitzungen (Zufriedenheit 8,3/10). Selbsteingeschätzte Kompetenz verbesserte sich signifikant bei 4 Wochen (SCCS +0,28; p≤,001) und blieb größtenteils bei 16 Wochen erhalten. In der klinischen Praxis stieg die Dokumentation von 87,9% auf 98,6% (p<,001), Antizipation nicht-somatischer Probleme von 57,7% auf 81,2% (p<,001). Gesundheitskosten änderten sich nicht signifikant.",
+  "uebertragbarkeit": "Niederlande, vergleichbares Sozialversicherungssystem, starke Hausarztrolle",
+  "autoren": "Modderkolk L et al.",
   "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43167789",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43167789/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43167789"
+  "pmid": "43181792",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43181792/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43181792"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43167789"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43181792"
  }
 }
