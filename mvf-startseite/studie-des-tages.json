@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-15",
+ "aufgenommen": "2026-12-16",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Schulung von Kliniker-Teams zur kontextualisierten Versorgung bei schwerer Erkrankung",
-  "worum_es_geht": "Gemischte Methoden-Evaluationsstudie der Effektivität und Kosteneffektivität einer Teamschulung zur Verbesserung der kontextualisierten Versorgung bei schwerer Erkrankung.",
-  "ergebnis": "81 Fachleute beteiligt; 87,7% besuchten beide Schulungssitzungen (Zufriedenheit 8,3/10). Selbsteingeschätzte Kompetenz verbesserte sich signifikant bei 4 Wochen (SCCS +0,28; p≤,001) und blieb größtenteils bei 16 Wochen erhalten. In der klinischen Praxis stieg die Dokumentation von 87,9% auf 98,6% (p<,001), Antizipation nicht-somatischer Probleme von 57,7% auf 81,2% (p<,001). Gesundheitskosten änderten sich nicht signifikant.",
-  "uebertragbarkeit": "Niederlande, vergleichbares Sozialversicherungssystem, starke Hausarztrolle",
-  "autoren": "Modderkolk L et al.",
+  "titel": "Hebammen-Personalkapazität in Schweizer Geburtskliniken",
+  "worum_es_geht": "Landesweite Querschnittsstudie zu strukturellen Merkmalen und Personalausstattung von 100 Schweizer Geburtskliniken (89% Rücklaufquote).",
+  "ergebnis": "Fehlquote (9,1 % der FTE) überstieg Vakanzquote (2,4 %). Vakanzen waren höher in französisch/italienisch/romanisch-sprechenden Regionen (RR 2,23; 95%-CrI 1,39-3,66) und ländlich/intermediär (RR 1,94; 95%-CrI 1,10-3,44). Personalisierungsquoten variierten: Geburtszentren 22 Geburten weniger pro FTE-Hebamme als Spitäler.",
+  "uebertragbarkeit": "Schweiz, gleiches Gesundheitssystem wie Deutschland; Strukturdaten direkt anwendbar.",
+  "autoren": "Widmer IN et al.",
   "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43181792",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43181792/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43181792"
+  "pmid": "43188174",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43188174/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43188174"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43181792"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43188174"
  }
 }
