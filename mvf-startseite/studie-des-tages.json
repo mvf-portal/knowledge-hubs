@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-16",
+ "aufgenommen": "2026-12-17",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Hebammen-Personalkapazität in Schweizer Geburtskliniken",
-  "worum_es_geht": "Landesweite Querschnittsstudie zu strukturellen Merkmalen und Personalausstattung von 100 Schweizer Geburtskliniken (89% Rücklaufquote).",
-  "ergebnis": "Fehlquote (9,1 % der FTE) überstieg Vakanzquote (2,4 %). Vakanzen waren höher in französisch/italienisch/romanisch-sprechenden Regionen (RR 2,23; 95%-CrI 1,39-3,66) und ländlich/intermediär (RR 1,94; 95%-CrI 1,10-3,44). Personalisierungsquoten variierten: Geburtszentren 22 Geburten weniger pro FTE-Hebamme als Spitäler.",
-  "uebertragbarkeit": "Schweiz, gleiches Gesundheitssystem wie Deutschland; Strukturdaten direkt anwendbar.",
-  "autoren": "Widmer IN et al.",
-  "zeitschrift": "BMC Health Serv Res",
+  "titel": "Gesunde und nachhaltige Ernährung in Pflegeheimen: Partizipatives Studiendesign",
+  "worum_es_geht": "Partizipatives Mixed-Methods-Design mit Citizen-Science-Ansatz zur Identifikation von Faktoren für gesunde und nachhaltige Ernährung in Pflegeheimen.",
+  "ergebnis": "10 Einflussfaktoren identifiziert: Lebensmittelauswahl, Menge, Zubereitung, Essumgebung, Nachhaltigkeit, soziale Aspekte, Individualisierung, Müll/Verpackung, Wissen/Beteiligung, Rahmenbedingungen; Bereitschaft für regionale/saisonale Lebensmittel hoch, Fleischreduktion/pflanzliche Proteine geringer akzeptiert.",
+  "uebertragbarkeit": "Österreich, deutschsprachiger Raum mit ähnlichen Pflegeheim-Strukturen; Methodik und Ergebnisse direkt übertragbar.",
+  "autoren": "Eglseer D et al.",
+  "zeitschrift": "J Clin Nurs",
   "jahr": "2026",
-  "pmid": "43188174",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43188174/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43188174"
+  "pmid": "43187045",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43187045/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43187045"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43188174"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43187045"
  }
 }
