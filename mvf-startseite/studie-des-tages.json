@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-17",
+ "aufgenommen": "2026-12-18",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Gesunde und nachhaltige Ernährung in Pflegeheimen: Partizipatives Studiendesign",
-  "worum_es_geht": "Partizipatives Mixed-Methods-Design mit Citizen-Science-Ansatz zur Identifikation von Faktoren für gesunde und nachhaltige Ernährung in Pflegeheimen.",
-  "ergebnis": "10 Einflussfaktoren identifiziert: Lebensmittelauswahl, Menge, Zubereitung, Essumgebung, Nachhaltigkeit, soziale Aspekte, Individualisierung, Müll/Verpackung, Wissen/Beteiligung, Rahmenbedingungen; Bereitschaft für regionale/saisonale Lebensmittel hoch, Fleischreduktion/pflanzliche Proteine geringer akzeptiert.",
-  "uebertragbarkeit": "Österreich, deutschsprachiger Raum mit ähnlichen Pflegeheim-Strukturen; Methodik und Ergebnisse direkt übertragbar.",
-  "autoren": "Eglseer D et al.",
-  "zeitschrift": "J Clin Nurs",
+  "titel": "Trauma-informierter Integrated-Care-Pathway für unbegleitete Asylkinder",
+  "worum_es_geht": "Qualitative Implementierungsevaluierung eines trauma-informierten Integrated-Care-Pathway für unbegleitete Asylkinder in Nordostlondon durch Interviews mit 31 Fachleuten (Gesundheit, Soziales, Pflegepersonen).",
+  "ergebnis": "Pathway breit akzeptiert; Mehrwert der multidisziplinären Zusammenarbeit (bes. Mental-Health-Kliniker und Health-Improvement-Praktiker) hervorgehoben. Enabler: strukturierte Follow-up, Prävention von Harm-Fokus, Belief in Trauma-informed-Care. Barrieren: Skill-Lücken, Rollenkonflikte, Multi-Agency-Koordinationsprobleme; hoher Zeitaufwand für assessments, Auswirkung auf Wartelisten.",
+  "uebertragbarkeit": "Großbritannien, aber Konzept der integrierten Versorgung für vulnerable Gruppen übertragbar",
+  "autoren": "Rayner L et al.",
+  "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43187045",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43187045/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43187045"
+  "pmid": "43199979",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43199979/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43199979"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43187045"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43199979"
  }
 }
