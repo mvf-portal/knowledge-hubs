@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-18",
+ "aufgenommen": "2026-12-19",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Trauma-informierter Integrated-Care-Pathway für unbegleitete Asylkinder",
-  "worum_es_geht": "Qualitative Implementierungsevaluierung eines trauma-informierten Integrated-Care-Pathway für unbegleitete Asylkinder in Nordostlondon durch Interviews mit 31 Fachleuten (Gesundheit, Soziales, Pflegepersonen).",
-  "ergebnis": "Pathway breit akzeptiert; Mehrwert der multidisziplinären Zusammenarbeit (bes. Mental-Health-Kliniker und Health-Improvement-Praktiker) hervorgehoben. Enabler: strukturierte Follow-up, Prävention von Harm-Fokus, Belief in Trauma-informed-Care. Barrieren: Skill-Lücken, Rollenkonflikte, Multi-Agency-Koordinationsprobleme; hoher Zeitaufwand für assessments, Auswirkung auf Wartelisten.",
-  "uebertragbarkeit": "Großbritannien, aber Konzept der integrierten Versorgung für vulnerable Gruppen übertragbar",
-  "autoren": "Rayner L et al.",
+  "titel": "Neue Arzneimittel in Finlands Erstattungssystem: Kostentrends 2011–2021",
+  "worum_es_geht": "Analyse von 193 neuen Arzneimitteln, die 2011–2021 in das finnische Erstattungssystem aufgenommen wurden, zur Entwicklung ihrer Kosten und Merkmale.",
+  "ergebnis": "Mediankosten für sechsmonatige Behandlung stiegen von 1.209 Euro (2011) auf 10.652 Euro (2021). Orphan-designierte Arzneimittel zeigten 12,2-fach höhere Kosten als andere (p<0,001). Oncology-Medikamente machten fast ein Drittel aus, 15 Prozent waren Erst-in-Klasse-Präparate.",
+  "uebertragbarkeit": "Finnland: Nordisches Sozialversicherungssystem, vergleichbare Erstattungsstruktur",
+  "autoren": "Kaustiala K et al.",
   "zeitschrift": "BMC Health Serv Res",
   "jahr": "2026",
-  "pmid": "43199979",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43199979/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43199979"
+  "pmid": "43206948",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43206948/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43206948"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43199979"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43206948"
  }
 }
