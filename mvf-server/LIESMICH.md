@@ -150,6 +150,22 @@ Tag Studien im Archiv stehen — ohne PubMed-Abruf, ohne Modellanfrage. Es ist
 also gleichgültig, ob an einem Morgen GitHubs Cron, der Server und die
 Laufwache alle drei anspringen.
 
+Für die **Meldung** gilt das nicht. Die Laufwache läuft um 05:00 und 08:00
+Ortszeit, der Server ruft den Dirigenten um 04:20 UTC — die Frührunde kommt
+ihm also zwanzig Minuten zuvor und findet zwangsläufig „KEIN Lauf heute“.
+Anstoßen soll sie trotzdem, dafür ist sie da. Seit dem 20.12.2026 meldet sie
+einen gescheiterten Lauf aus dieser Runde aber nicht mehr sofort, sondern
+schreibt ihn nur ins Protokoll: Der Dirigent weckt denselben Hub gleich noch
+einmal, und meist gelingt es dann. Erst die Runde um 08:00 meldet, was dann
+noch offen ist. Dasselbe gilt für die Wochen- und Monatsausgabe, die der
+Dirigent erst gegen 05:55 startet.
+
+Der Anlass: Am 20.12.2026 scheiterte der von der Frührunde angestoßene Lauf
+von neuro-portal um 05:12 an der PMID-Schwelle, um 05:13 ging die Mail „1
+Lauf/Laeufe heute früh gescheitert“ hinaus, und um 05:26 lief der Hub. Und
+freitags meldete die Frührunde fünfmal in einem Monat zwanzig versäumte
+Wochenausgaben, die eine Stunde später alle sauber durchliefen.
+
 Das Token hat ein Ablaufdatum. Der Ausfall wäre nicht still — er steht in
-`wecker.log.php` und fällt spätestens in der 09-Uhr-Meldung der Laufwache auf —,
+`wecker.log.php` und fällt spätestens in der 08-Uhr-Meldung der Laufwache auf —,
 aber das Datum gehört trotzdem in den Kalender.

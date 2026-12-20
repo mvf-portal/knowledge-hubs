@@ -243,6 +243,37 @@ def laeufe_von_heute(repo: str, workflow: str, heute: str) -> list[dict]:
 DIRIGENT_REPO = "mvf-portal/knowledge-hubs"
 DIRIGENT_WORKFLOW = "dirigent.yml"
 
+# Wann der Dirigent den Tag anstoesst. Der MVF-Server ruft ihn um 04:20 UTC;
+# gemessen am 20.12.2026 ueber zwoelf Tage begann jeder Lauf zwischen
+# 04:20:04 und 04:20:14 UTC. Das Wecken der zwanzig Hubs zieht sich danach
+# bis 04:27, die Wochen- und Monatsausgabe startet er gegen 04:55.
+#
+# Die Wache auf dem Redaktionsrechner laeuft um 05:00 und 08:00 Ortszeit,
+# die erste Runde also ZWANZIG MINUTEN VOR dem Dirigenten. Sie findet dann
+# zwangslaeufig "KEIN Lauf heute" vor - nicht weil etwas fehlt, sondern weil
+# der Tag noch nicht angefangen hat. Anstossen soll sie trotzdem, denn genau
+# dafuer ist sie da. Melden soll sie es nicht: Am 20.12.2026 scheiterte der
+# von ihr angestossene neuro-Lauf um 05:12 an der PMID-Schwelle, der
+# Dirigent weckte ihn um 05:26 noch einmal, und der Lauf gelang. Die Mail
+# "1 Lauf/Laeufe heute frueh gescheitert" ging um 05:13 hinaus, also
+# dreizehn Minuten bevor sich die Sache von selbst erledigte.
+#
+# Stummgestellt wird damit nichts. Die Runde um 08:00 laeuft NACH dem
+# Dirigenten und gilt wegen AUSLOESER_BIS = 8 als Kontrolle, die jede
+# Luecke meldet. Was um 05:00 nur im Protokoll steht, geht um 08:00 als
+# Mail hinaus, falls es dann noch offen ist.
+DIRIGENT_START_UTC = dt.time(4, 20)
+
+
+def dirigent_kommt_noch(jetzt: dt.datetime) -> bool:
+    """Steht der Dirigentenlauf von heute noch bevor?
+
+    Gerechnet wird in UTC, weil der Weckruf in UTC steht: In der Winterzeit
+    liegt er auf 05:20 Ortszeit, in der Sommerzeit auf 06:20. Eine Schwelle
+    in Ortszeit waere im Maerz und Oktober eine Stunde falsch.
+    """
+    return jetzt.astimezone(dt.timezone.utc).time() < DIRIGENT_START_UTC
+
 
 def dirigent_unterwegs(heute: str) -> dict | None:
     """Ein Dirigenten-Lauf von heute, der noch nicht durch ist - oder nichts.
@@ -343,7 +374,21 @@ def pruefen(name: str, repo: str, workflow: str, heute: str,
     elif wartend:
         tat = "nicht angestossen (Dirigent ist noch unterwegs)"
     else:
-        tat = anstossen(repo, workflow)
+        # MIT zusatz. Bis zum 20.12.2026 stand hier anstossen(repo, workflow):
+        # Die Signatur nahm den Zusatz entgegen, der Aufrufer baute ihn, und
+        # hier fiel er auf den Boden. newsletter-spur.yml verlangt die Eingabe
+        # `spur`, also antwortete GitHub mit HTTP 422 'Required input spur not
+        # provided' - fuenfmal seit dem 20.11.2026, jedes Mal fuer alle zwanzig
+        # Hubs, und jedes Mal stand im Betreff der Meldung '20 Lauf/Laeufe
+        # heute frueh gescheitert'.
+        #
+        # Dieser Fehler allein behoben waere ein Rueckschritt gewesen: Die
+        # Wochenausgabe startet der Dirigent selbst gegen 05:55, die Wache sah
+        # um 05:00 nach. Ein gelungener Anstoss haette die Ausgabe freitags
+        # zweimal an die Leserschaft geschickt. Der 422 hat das verhindert.
+        # Deshalb prueft die Wache die Spuren seit heute erst, wenn der
+        # Dirigent durch ist - siehe unten bei den Spuren.
+        tat = anstossen(repo, workflow, zusatz)
     return f"!! {name}: {grund} - {tat}", True, tat == "angestossen"
 
 
@@ -443,6 +488,7 @@ def main() -> int:
 
     # Erst den Dirigenten fragen, dann die Hubs: Sonst wecken beide.
     wartend = dirigent_unterwegs(heute)
+    kommt_noch = dirigent_kommt_noch(jetzt)
     if wartend:
         zeilen.append(f"!! Dirigent: seit {wartend['wann']:%H:%M} Uhr noch nicht "
                       f"durch ({wartend['status']}) - diese Runde stoesst "
@@ -501,6 +547,14 @@ def main() -> int:
                 continue  # steht schon in auffaellig
             if angestossen_erfolgreich(repo, workflow, heute):
                 continue
+            if kommt_noch:
+                # Der Dirigent weckt diesen Hub gleich noch einmal. Erst
+                # wenn auch das misslingt, ist es eine Stoerung - und das
+                # sieht die Kontrollrunde um 08:00.
+                zeilen.append(f"-- {name}: angestossener Lauf ist "
+                              f"gescheitert; der Dirigent weckt ihn gleich "
+                              f"noch einmal, die Runde um 08:00 sieht nach.")
+                continue
             zeilen.append(f"!! {name}: angestossener Lauf ist gescheitert")
             auffaellig.append(name)
     if nachweisen and (a.trocken or wartend):
@@ -549,7 +603,32 @@ def main() -> int:
     # An Tagen ohne faellige Spur steht hier keine einzige Zeile. Das ist
     # der Punkt: Eine Wache, die an sechs von sieben Tagen "kein Lauf"
     # meldet, wird am siebten nicht mehr gelesen.
-    for spur in spuren_von_heute(jetzt.date()):
+    # Die Spuren startet der Dirigent selbst, und zwar erst am Ende seines
+    # Laufs: gemessen am 20.12.2026 ueber sechs Spurtage zwischen 04:51 und
+    # 04:57 UTC, also gegen 05:55 Ortszeit. Die Runde um 05:00 sah also
+    # jeden Freitag eine Ausgabe nach, die noch gar nicht faellig war, hielt
+    # das fuer ein Versaeumnis und wollte nachhelfen.
+    #
+    # Gelungen ist ihr das nie, weil der Zusatz -f spur=... unterwegs
+    # verlorenging (siehe anstossen() weiter oben). Deshalb blieb es bei
+    # einer Mail mit zwanzig Fehlerzeilen, waehrend eine Stunde spaeter
+    # alle zwanzig Wochenausgaben sauber durchliefen. Mit behobenem Zusatz
+    # waere daraus ein doppelter Versand an die Leserschaft geworden.
+    #
+    # Darum diese Wache: Solange der Dirigent heute noch kommt oder noch
+    # laeuft, sagt die Runde nur, dass sie wartet. Die Runde um 08:00 ist
+    # nach ihm dran und prueft die Spuren wie bisher.
+    if spuren_von_heute(jetzt.date()) and (kommt_noch or wartend):
+        welche = ", ".join(SPUR_NAME[s] for s in spuren_von_heute(jetzt.date()))
+        grund = ("der Dirigent steht noch aus" if kommt_noch
+                 else "der Dirigent ist noch unterwegs")
+        zeilen.append(f"-- {welche}: noch nicht geprueft, {grund}. Er startet "
+                      f"sie selbst gegen 05:55 Uhr; die Runde um 08:00 sieht nach.")
+        spuren_heute: list[str] = []
+    else:
+        spuren_heute = spuren_von_heute(jetzt.date())
+
+    for spur in spuren_heute:
         bez = SPUR_NAME[spur]
         zusatz = ("-f", f"spur={spur}")
         schlecht = 0

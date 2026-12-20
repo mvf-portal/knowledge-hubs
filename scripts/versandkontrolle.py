@@ -122,6 +122,35 @@ def kampagnen(schluessel: str) -> list[dict]:
         return json.load(r).get("campaigns", [])
 
 
+def versaeumt(stand: str, sendezeit: "dt.datetime | None",
+              jetzt: dt.datetime) -> bool:
+    """Ist dieser Mailchimp-Zustand ein Versaeumnis - oder nur noch nicht dran?
+
+    Bis zum 20.12.2026 galt jeder Hub als versaeumt, der noch nicht
+    versendet war. Die Kontrolle laeuft aber auch morgens, und der Versand
+    ist auf 10:00 terminiert. Also meldete sie neunmal in dreissig Tagen
+    "Versand TT.MM.: 17 Hub(s) nicht versendet", waehrend im Protokoll
+    darunter siebzehnmal "schedule (geplant 10:00 Uhr)" stand. Der Betreff
+    behauptete ein Versaeumnis, der Text sagte planmaessig.
+
+    Dieselbe Lehre steht in dieser Datei schon zweimal, ueber
+    WOCHENENDE_AUS und ueber angehalten(): Wer solche Meldungen ein paar
+    Wochen liest, liest irgendwann auch den echten Alarm nicht mehr.
+
+    sending heisst, Mailchimp verschickt in diesem Augenblick. Das ist nie
+    ein Versaeumnis, auch wenn die Sendezeit schon verstrichen ist.
+
+    Eine terminierte Ausgabe OHNE Sendezeit gilt als versaeumt: Dann ist
+    nicht festzustellen, ob sie noch kommt, und eine Wache, die im
+    Zweifel schweigt, ist keine.
+    """
+    if stand == "sending":
+        return False
+    if stand != "schedule":
+        return True
+    return sendezeit is None or sendezeit <= jetzt
+
+
 def main() -> int:
     p = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     p.add_argument("--tag", default=dt.datetime.now(TZ).date().isoformat())
@@ -131,6 +160,7 @@ def main() -> int:
 
     tag = dt.date.fromisoformat(a.tag)
     stempel = tag.strftime("%d.%m.%Y")          # so steht das Datum im Titel
+    jetzt = dt.datetime.now(TZ)
 
     # Vor dem Schluessel geprueft: Am Wochenende gibt es nichts zu fragen, also
     # auch keinen Grund, an einem fehlenden Mailchimp-Schluessel zu scheitern.
@@ -148,6 +178,7 @@ def main() -> int:
     zeilen = [f"Versandkontrolle {stempel}", ""]
     versendet, offen = 0, []
     angehaltene: list[str] = []
+    terminierte: list[str] = []
     for name, repo in PORTALE:
         if repo.endswith("knowledge-hubs"):
             continue
@@ -171,10 +202,15 @@ def main() -> int:
         k = treffer[0]
         stand = k["status"]
         anzahl = k.get("emails_sent", 0)
-        wann = k.get("send_time") or ""
-        if wann:
-            wann = dt.datetime.fromisoformat(wann.replace("Z", "+00:00")).astimezone(TZ)
-            wann = f"{wann:%H:%M}"
+        # Die Zeit wird zweimal gebraucht: als Text fuers Protokoll und als
+        # Zeitpunkt fuer versaeumt(). Frueher wurde sie an dieser Stelle
+        # sofort zu "%H:%M" und war damit nicht mehr vergleichbar.
+        sendezeit = None
+        wann = ""
+        if k.get("send_time"):
+            sendezeit = dt.datetime.fromisoformat(
+                k["send_time"].replace("Z", "+00:00")).astimezone(TZ)
+            wann = f"{sendezeit:%H:%M}"
         if halt:
             # Angehalten und trotzdem draussen: Das ist der eine Fall, in dem
             # ein gestoppter Hub sehr wohl Alarm ist. Der Torwaechter hat
@@ -191,8 +227,15 @@ def main() -> int:
         if stand == "sent":
             versendet += 1
             zeilen.append(f"OK {name:<34} versendet {wann} Uhr an {anzahl} Empfänger")
-        elif stand in ("schedule", "sending"):
-            zeilen.append(f"…  {name:<34} {stand} (geplant {wann} Uhr)")
+        elif not versaeumt(stand, sendezeit, jetzt):
+            terminierte.append(name)
+            zeit = f"{wann} Uhr" if wann else "ohne Zeitangabe"
+            lage = ("wird gerade versendet" if stand == "sending"
+                    else f"terminiert auf {zeit}")
+            zeilen.append(f"…  {name:<34} {lage}")
+        elif stand == "schedule":
+            zeilen.append(f"!! {name:<34} terminiert auf {wann or '?'} Uhr "
+                          f"und immer noch nicht hinaus")
             offen.append(name)
         else:
             zeilen.append(f"!! {name:<34} Status '{stand}' - NICHT versendet")
@@ -206,6 +249,12 @@ def main() -> int:
     soll = zahl - len(angehaltene)
     nachsatz = (f" {len(angehaltene)} vom Torwächter angehalten, planmäßig "
                 f"ohne Versand." if angehaltene else "")
+    # Terminierte gehoeren genannt, aber nicht als Luecke. "0 von 17
+    # versendet" las sich morgens wie ein Totalausfall, obwohl alle
+    # siebzehn Ausgaben bei Mailchimp standen und auf 10:00 warteten.
+    if terminierte:
+        nachsatz += (f" {len(terminierte)} terminiert und noch nicht "
+                     f"fällig.")
     zeilen.append(f"\n{versendet} von {soll} versendet.{nachsatz}")
     text = "\n".join(zeilen)
     print(text)

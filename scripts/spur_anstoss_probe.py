@@ -16,6 +16,20 @@ gh uebergeben haette, wird mit der Zeile verglichen, die der Dirigent am
 Das ist der Punkt, an dem `--f spur=` falsch sein koennte, ohne dass es
 jemals auffiele: Die Wache stoesst nur an, was fehlt, und es fehlte noch
 nie etwas. Eine Vorkehrung, die nie zuendet, ist nicht geprueft.
+
+UND GENAU DAS IST IHR TROTZDEM ENTGANGEN
+----------------------------------------
+Vom 20.11. bis zum 20.12.2026 antwortete GitHub auf jeden Spur-Anstoss
+dieser Wache mit HTTP 422, "Required input spur not provided" - fuenfmal,
+jedes Mal fuer alle zwanzig Hubs. Diese Probe meldete die ganze Zeit null
+Abweichungen, und sie log dabei nicht: `anstossen()` war richtig gebaut.
+Falsch war der AUFRUF. `pruefen()` nahm den Zusatz als Parameter entgegen
+und gab ihn nicht weiter - ein Argument, das in der Signatur stand und im
+Rumpf nicht vorkam.
+
+Die Lehre: Eine Probe, die nur das Stueck prueft, sagt nichts ueber die
+Kette. Seit dem 20.12.2026 geht Fall 5 deshalb durch `pruefen()` statt
+durch `anstossen()` - also genau den Weg, den die Wache morgens nimmt.
 """
 from __future__ import annotations
 
@@ -72,6 +86,28 @@ def main() -> int:
         fehler += 1
     else:
         print("Gegenprobe: ein falscher Zusatz fällt auf.")
+
+    # 5 DIE KETTE. Nicht anstossen() wird gerufen, sondern pruefen() - der
+    #   Weg, den die Wache morgens wirklich nimmt. Ohne heutigen Lauf
+    #   (der Mitschreiber liefert eine leere Liste) stoesst sie an, und
+    #   hier zeigt sich, ob der Zusatz bis zu gh durchkommt.
+    mitschrift.clear()
+    zeile, auffaellig, laeuft = L.pruefen(
+        "Pflege (Wochenausgabe)", "mvf-portal/pflege-portal",
+        L.SPUR_WORKFLOW, "2026-12-20", False, None, ("-f", "spur=woche"))
+    gestartet = [m for m in mitschrift if m[:2] == ["workflow", "run"]]
+    print("über pruefen():", " ".join(gestartet[-1]) if gestartet
+          else "GAR NICHT ANGESTOSSEN")
+    if not gestartet:
+        print("  ABWEICHUNG: pruefen() hat nichts angestoßen.")
+        fehler += 1
+    elif gestartet[-1] != VORBILD:
+        print("  ABWEICHUNG: über pruefen() kommt ein anderer Befehl an "
+              "als über anstossen() - der Zusatz geht unterwegs verloren.")
+        fehler += 1
+    if not laeuft:
+        print(f"  ABWEICHUNG: pruefen() meldet den Anstoß nicht: {zeile!r}")
+        fehler += 1
 
     print(f"\n{fehler} Abweichung(en).")
     return 1 if fehler else 0
