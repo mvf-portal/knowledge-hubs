@@ -75,6 +75,10 @@ const HERKUNFT_ERLAUBT = [
     'https://kinder.m-vf.de',
     'https://neuro.m-vf.de',
     'https://genom.m-vf.de',
+    // Seit 21.12.2026, Peters Freigabe. Ohne diese beiden Zeilen
+    // antwortet der Endpunkt auf jede Anmeldung von dort mit 403.
+    'https://schlaf.m-vf.de',
+    'https://landmark.m-vf.de',
 ];
 
 $herkunft = $_SERVER['HTTP_ORIGIN'] ?? '';
