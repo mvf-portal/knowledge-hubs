@@ -55,13 +55,12 @@ env:
   # Repo:Tage, durch Leerzeichen getrennt. Sie stehen NICHT in HUBS, weil der
   # Schritt darunter sie immer mit nur_studien=true weckt.
   #
-  # landmark steht in portal-vorlage/portale.json auf bereit: false, weil der
-  # Versand an zwei Dingen haengt, die nicht im Repo liegen: Levans
-  # INTERESSEN-Eintrag in anmeldung-zugang.php auf dem MVF-Server, und die
-  # Mailchimp-Gruppe. Dass letztere fehlt, steht in der Quelle selbst
-  # (MC_GRUPPE_FELD und MC_TAG_STUDIEN sind in landmark-portal/portal.json
-  # leer, MC_TAG_ID ist "0"). Sobald beides steht, wandert der Hub nach HUBS
-  # und die Zeile hier faellt weg.
+  # ⚠ Dieser Befund ist ueberholt, siehe unten. Die Mailchimp-Gruppe gab es
+  # am 21.12.2026 bereits. Dass MC_TAG_ID auf "0" und MC_TAG_STUDIEN leer
+  # steht, ist KEIN Mangel: In der Liste stehen 41 statische Segmente,
+  # keines fuer einen der Hubs, und jeder laufende Hub fuehrt dieselben
+  # leeren Werte. Kein Skript liest diese Felder noch, seit die Anmeldung
+  # am 01.09.2026 auf den MVF-Server umgezogen ist.
   #
   # Zweiwochentakt, Peter am 05.12.2026. Gemessen am 03.12.2026: PubMed
   # liefert fuer die 23 Blaetter dieses Zuschnitts 1.512 Arbeiten im Jahr,
@@ -69,18 +68,26 @@ env:
   # sechs Plaetze. Taeglich waeren es 5,8 Kandidaten fuer sechs Plaetze, der
   # Hub muesste also nehmen, was da ist.
   #
-  # LEER SEIT 10.12.2026, auf Peters Wort. Er hatte das Portal am
-  # 05.12.2026 zurueckgestellt ("stopp. wir stellen das Portal erst mal
-  # zurueck, ich muss mehr Zeit haben, mich damit zu befassen"), und der
-  # Eintrag hier haette es ab dem 21.12.2026 alle 14 Tage geweckt. Der Hub
-  # hat keinen eigenen Zeitplan, sein letzter Lauf am 07.12.2026 war ein
-  # Handstart. Ohne diese Zeile steht er still, und das ist gewollt.
+  # WIEDER BESETZT SEIT 21.12.2026, auf Peters Wort: "ja 2 wochen takt und
+  # live damit". Der Hub stand seit dem 10.12.2026 still, Peter hatte ihn
+  # am 05.12.2026 zurueckgestellt.
+  #
+  # Modus "versand", nicht "studien": Landmark steht seit dem 21.12.2026 in
+  # portale.json auf bereit: true, legt also auch die Kampagne an. Die
+  # Mailchimp-Gruppe ist da (Kategorie 6d0a9f8138, Interest d16b7eadfd).
+  #
+  # ⚠ Der Eintrag in INTERESSEN auf dem MVF-Server fehlt noch. Bis er da
+  # ist, versendet der Hub zwar, aber niemand kann sich neu anmelden: Der
+  # Endpunkt weist den Schluessel "landmark" mit unbekannter-hub ab.
+  #
+  # Heute, am 21.12.2026, ist Tag 14 seit dem Anker und damit faellig.
+  # Danach: 04.01.2027, 18.01.2027 und so fort.
   #
   # Die Variable bleibt gesetzt, nur leer. Entfernt man sie ganz, bricht
   # der Schritt unten an "for EINTRAG in $HUBS_TAKT" ab, weil set -u eine
   # ungesetzte Variable nicht zulaesst. Leer gesetzt laeuft die Schleife
   # null Durchgaenge, gemessen am 10.12.2026.
-  HUBS_TAKT: ""
+  HUBS_TAKT: "landmark-portal:14:versand"
 
 jobs:
   wecken:
@@ -187,7 +194,18 @@ jobs:
           for EINTRAG in $HUBS_TAKT
           do
             REPO=${EINTRAG%%:*}
-            TAKT=${EINTRAG##*:}
+            REST=${EINTRAG#*:}
+            TAKT=${REST%%:*}
+            # Dritter Teil, seit 21.12.2026: studien oder versand. Fehlt
+            # er, bleibt es bei studien, damit aeltere Eintraege ohne
+            # Aenderung weiterlaufen.
+            if [ "$REST" = "$TAKT" ]; then MODUS=studien; else MODUS=${REST#*:}; fi
+            case "$MODUS" in
+              studien) NUR=true ;;
+              versand) NUR=false ;;
+              *) echo "::error::$REPO hat Modus '$MODUS' - erlaubt sind studien und versand"
+                 exit 1 ;;
+            esac
             if [ "$TAKT" -le 0 ]; then
               echo "::error::$REPO hat Takt $TAKT - das kann nicht sein"
               exit 1
@@ -196,11 +214,12 @@ jobs:
               echo "$REPO: heute nicht fällig (Tag $TAGE seit $ANKER, Takt $TAKT)"
               continue
             fi
-            # IMMER nur_studien: Dieser Hub holt Studien und legt keine
-            # Kampagne an, solange er auf bereit: false steht.
+            # nur_studien folgt dem Modus. Ein Hub auf bereit: false holt
+            # nur Studien, ein Hub auf bereit: true legt auch die Kampagne
+            # an.
             if gh workflow run update-studies.yml -R "mvf-portal/$REPO" \
-                 -f nur_studien=true; then
-              echo "angestoßen: $REPO (Tag $TAGE, Takt $TAKT, nur Studien)"
+                 -f nur_studien=$NUR; then
+              echo "angestoßen: $REPO (Tag $TAGE, Takt $TAKT, Modus $MODUS)"
             else
               echo "::error::$REPO ließ sich nicht anstoßen"
               exit 1
