@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-20",
+ "aufgenommen": "2026-12-21",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Erfolg in Partnered Health Research: Vielfältige Definitionen und Alignmentprozesse",
-  "worum_es_geht": "Qualitative Interpretive-Descriptive-Studie mit 42 akademischen Forschern und Wissensnutzern aus kanadischen Partnered-Health-Research-Projekten (2011–2019) zu Erfolgsfaktoren.",
-  "ergebnis": "Zwei Hauptthemen: (i) Erfolg variiert innerhalb und über Projekte hinaus; (ii) Erfolg erfordert Alignment von Vorbereitung und Opportunity. Schlüsselerkenntnis: Einigung auf gemeinsame Ziele ist Fundament; Beziehungserfolg ist notwendige (aber nicht hinreichende) Bedingung für Projekterfolg. Tangible Aktionen sind seltene, aber kritische Erfolgsindikatoren. Alignment multiple Formen möglich; Lernen aus Fehlschlägen optimiert Alignment über Zeit.",
-  "uebertragbarkeit": "Kanada, Partnered Research – Prinzipien übertragbar auf deutsches Versorgungsforschungs-Ökosystem",
-  "autoren": "Sibley KM et al.",
-  "zeitschrift": "Res Involv Engagem",
+  "titel": "Informelle Pflege und extreme soziale Isolation in Deutschland",
+  "worum_es_geht": "Querschnittsstudie mit 2.587 deutschen Erwachsenen untersuchte den Zusammenhang zwischen informeller Pflege und Hikikomori-Symptomen.",
+  "ergebnis": "Frauen mit informeller Pflegeleistung zeigten signifikant weniger Hikikomori-Symptome (β = -2,90; p < 0,01), dieser Effekt bei Männern nicht nachweisbar (Interaktionsterm p < 0,01). Erste Studie zu diesem Zusammenhang; Ergebnis deutet auf Schutzeffekt der Caregiving-Aktivität für Frauen hin.",
+  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte; Erkenntnisse zu sozialer Isolation und Caregiving direkt übertragbar.",
+  "autoren": "Hajek A et al.",
+  "zeitschrift": "J Am Med Dir Assoc",
   "jahr": "2026",
-  "pmid": "43212657",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43212657/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43212657"
+  "pmid": "43216328",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43216328/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43216328"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43212657"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43216328"
  }
 }
