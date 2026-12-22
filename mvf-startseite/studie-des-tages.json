@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-21",
+ "aufgenommen": "2026-12-22",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Informelle Pflege und extreme soziale Isolation in Deutschland",
-  "worum_es_geht": "Querschnittsstudie mit 2.587 deutschen Erwachsenen untersuchte den Zusammenhang zwischen informeller Pflege und Hikikomori-Symptomen.",
-  "ergebnis": "Frauen mit informeller Pflegeleistung zeigten signifikant weniger Hikikomori-Symptome (β = -2,90; p < 0,01), dieser Effekt bei Männern nicht nachweisbar (Interaktionsterm p < 0,01). Erste Studie zu diesem Zusammenhang; Ergebnis deutet auf Schutzeffekt der Caregiving-Aktivität für Frauen hin.",
-  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte; Erkenntnisse zu sozialer Isolation und Caregiving direkt übertragbar.",
-  "autoren": "Hajek A et al.",
-  "zeitschrift": "J Am Med Dir Assoc",
+  "titel": "Psychische Belastung von Familien mit krebskrankem Elternteil: Trauer, Überforderung, Einsamkeit",
+  "worum_es_geht": "Qualitative Studie mit 16 gesunden Elternteilen (9 Frauen, 7 Männer) zur alltäglichen emotionalen Belastung von Familien mit minderjährigen Kindern, bei denen ein Elternteil an Krebs erkrankt ist.",
+  "ergebnis": "Thematische Analyse von 27 Transkripten identifizierte drei Kernthemen: Endlichkeit und Trauer, Überforderung und Einsamkeit. Krebs der Eltern fungiert als chronischer systemischer Stressor, der Familiendynamiken persistent disrupted und kontinuierliche Adaptation erfordert.",
+  "uebertragbarkeit": "Deutschland/österreichische Strukturen, qualitative Versorgungsforschung; Aussagen zu psychosozialen Belastungen systemunabhängig relevant",
+  "autoren": "Heier L et al.",
+  "zeitschrift": "Palliat Support Care",
   "jahr": "2026",
-  "pmid": "43216328",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43216328/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43216328"
+  "pmid": "43219831",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43219831/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43219831"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43216328"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43219831"
  }
 }
