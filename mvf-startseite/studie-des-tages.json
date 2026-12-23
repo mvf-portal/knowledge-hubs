@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-22",
+ "aufgenommen": "2026-12-23",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Psychische Belastung von Familien mit krebskrankem Elternteil: Trauer, Überforderung, Einsamkeit",
-  "worum_es_geht": "Qualitative Studie mit 16 gesunden Elternteilen (9 Frauen, 7 Männer) zur alltäglichen emotionalen Belastung von Familien mit minderjährigen Kindern, bei denen ein Elternteil an Krebs erkrankt ist.",
-  "ergebnis": "Thematische Analyse von 27 Transkripten identifizierte drei Kernthemen: Endlichkeit und Trauer, Überforderung und Einsamkeit. Krebs der Eltern fungiert als chronischer systemischer Stressor, der Familiendynamiken persistent disrupted und kontinuierliche Adaptation erfordert.",
-  "uebertragbarkeit": "Deutschland/österreichische Strukturen, qualitative Versorgungsforschung; Aussagen zu psychosozialen Belastungen systemunabhängig relevant",
-  "autoren": "Heier L et al.",
-  "zeitschrift": "Palliat Support Care",
+  "titel": "Zahngesundheitsförderung in der Pflege: Akzeptanz von Interventionen",
+  "worum_es_geht": "Pflegefachpersonen in deutschen Krankenhäusern und stationären Einrichtungen bewerteten die Akzeptanz von sechs Interventionen des Expertenstandards zur Mundgesundheitsförderung.",
+  "ergebnis": "Akzeptanzraten für alle sechs Komponenten waren hoch (89,0% bis 98,7%), mit höchsten Werten für Schulung und Weiterbildung, Mundtrockenheitsmanagement sowie regelmäßige Mundpflege. Unterschiede zwischen Interventionen waren statistisch signifikant (F=61,18; p<0,001).",
+  "uebertragbarkeit": "Deutsche Daten, Implementierungsforschung zum Expertenstandard",
+  "autoren": "Pazdziernik D et al.",
+  "zeitschrift": "JMIR Form Res",
   "jahr": "2026",
-  "pmid": "43219831",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43219831/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43219831"
+  "pmid": "43227431",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43227431/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43227431"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43219831"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43227431"
  }
 }
