@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-23",
+ "aufgenommen": "2026-12-24",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Zahngesundheitsförderung in der Pflege: Akzeptanz von Interventionen",
-  "worum_es_geht": "Pflegefachpersonen in deutschen Krankenhäusern und stationären Einrichtungen bewerteten die Akzeptanz von sechs Interventionen des Expertenstandards zur Mundgesundheitsförderung.",
-  "ergebnis": "Akzeptanzraten für alle sechs Komponenten waren hoch (89,0% bis 98,7%), mit höchsten Werten für Schulung und Weiterbildung, Mundtrockenheitsmanagement sowie regelmäßige Mundpflege. Unterschiede zwischen Interventionen waren statistisch signifikant (F=61,18; p<0,001).",
-  "uebertragbarkeit": "Deutsche Daten, Implementierungsforschung zum Expertenstandard",
-  "autoren": "Pazdziernik D et al.",
-  "zeitschrift": "JMIR Form Res",
+  "titel": "mHealth-Apps zur Bluthochdruckbehandlung: Einstellungen und Informationsbedarf deutscher Kardiologen",
+  "worum_es_geht": "Eine Querschnittsbefragung von 200 deutschen Kardiologen untersuchte die Nutzung von Wearables und digitalen Technologien in der Bluthochdruckbehandlung sowie Einstellungen zu mHealth-Apps.",
+  "ergebnis": "92 % (n=184) der Kardiologen äußerten positive Einstellungen gegenüber mHealth-Apps, 79 % (n=158) würden diese empfehlen. Allerdings fühlten sich nur 20 % (n=40) gut oder sehr gut informiert. Hauptbarrieren waren inadequate Vergütung (89,5 %; n=179) und technische Probleme (81,5 %; n=163). Der Informationsbedarf war am höchsten für Wirksamkeitsnachweise (Mittelwert 3,7).",
+  "uebertragbarkeit": "Deutsche Stichprobe mit direkter Relevanz für das Versorgungssystem",
+  "autoren": "May S et al.",
+  "zeitschrift": "JMIR Hum Factors",
   "jahr": "2026",
-  "pmid": "43227431",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43227431/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43227431"
+  "pmid": "43233489",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43233489/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43233489"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43227431"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43233489"
  }
 }
