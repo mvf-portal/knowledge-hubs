@@ -48,6 +48,7 @@ env:
     versorgungsforschung-portal klima-gesundheit-portal ki-gesundheit-portal
     pflege-portal longevity-portal healthliteracy-portal impfen-portal
     ncd-portal gender-portal adipositas-portal safety-portal mental-portal
+    schlaf-portal
     onkologie-portal kardio-portal diabetes-portal
     auge-portal muskel-portal kinder-portal neuro-portal genom-portal
 

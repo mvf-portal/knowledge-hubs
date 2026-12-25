@@ -62,6 +62,12 @@ LAEUFE = [
     ("Adipositas", "mvf-portal/adipositas-portal", "update-studies.yml"),
     ("Patientensicherheit", "mvf-portal/safety-portal", "update-studies.yml"),
     ("Psychische Gesundheit", "mvf-portal/mental-portal", "update-studies.yml"),
+    # Nachgetragen am 25.12.2026: Der Hub stand in portale.json und im
+    # Sammelbericht, aber weder hier noch in dirigent.yml. Er wurde deshalb
+    # nie geweckt, hatte seit dem 21.12.2026 keinen Lauf, und der Bericht
+    # meldete das nicht, weil ein Hub ohne Statusdatei von heute und ohne
+    # WARTEND-Eintrag dort gar nicht erst auftaucht.
+    ("Schlafmedizin", "mvf-portal/schlaf-portal", "update-studies.yml"),
     ("Onkologie", "mvf-portal/onkologie-portal", "update-studies.yml"),
     ("Kardiologie", "mvf-portal/kardio-portal", "update-studies.yml"),
     ("Diabetes", "mvf-portal/diabetes-portal", "update-studies.yml"),
