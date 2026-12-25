@@ -122,7 +122,23 @@ BERICHT_ZUSTAENDIG = "mvf-portal"
 # weekday() < 5, mechanisch war also alles richtig. Feiertage und
 # Redaktionspausen stehen seitdem in hub-scripts/ruhetage.py, die der Workflow
 # nach scripts/gemeinsam holt - dieselbe Datei, die auch die Hubs auswerten.
-sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "gemeinsam"))
+#
+# Zwei Orte, weil es zwei Lagen gibt: In GitHub Actions liegt die Datei unter
+# scripts/gemeinsam, im Arbeitsordner auf dem Bueroechner als Geschwisterordner
+# hub-scripts neben diesem Repo (dieselbe Annahme wie in sponsorenbericht.py).
+# Ohne den zweiten Ort bricht jedes Skript, das von hier importiert, auf dem
+# Buerorechner mit ModuleNotFoundError ab - und das trifft die Morgenmeldung
+# um 08:00, nicht den Lauf in der Cloud.
+_HIER = pathlib.Path(__file__).resolve().parent
+for _ort in (_HIER / "gemeinsam", _HIER.parent.parent / "hub-scripts"):
+    if (_ort / "ruhetage.py").exists():
+        sys.path.insert(0, str(_ort))
+        break
+else:
+    raise SystemExit(
+        "ruhetage.py nicht gefunden - erwartet in scripts/gemeinsam (holt der "
+        "Workflow aus mvf-portal/hub-scripts, Zweig stabil) oder im "
+        "Geschwisterordner hub-scripts.")
 import ruhetage  # noqa: E402
 
 
