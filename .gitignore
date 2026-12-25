@@ -17,3 +17,9 @@ mvf-server/ideen/schluessel-merken.txt
 *.vor-*
 laufwache.log
 morgenmeldung.log
+
+# Die gemeinsamen Hub-Skripte. versand-bericht.yml und versandkontrolle.yml
+# holen hub-scripts (Zweig stabil) hierher, damit Bericht und Kontrolle
+# dieselbe ruhetage.py lesen wie die Hubs. Der Ordner gehoert nicht ins Repo -
+# er ist eine Arbeitskopie eines anderen.
+scripts/gemeinsam/

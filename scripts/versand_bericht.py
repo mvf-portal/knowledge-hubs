@@ -58,6 +58,7 @@ PORTALE = [
     ("Adipositas", "mvf-portal/adipositas-portal"),
     ("Patientensicherheit", "mvf-portal/safety-portal"),
     ("Psychische Gesundheit", "mvf-portal/mental-portal"),
+    ("Schlafmedizin", "mvf-portal/schlaf-portal"),
     ("Onkologie", "mvf-portal/onkologie-portal"),
     ("Kardiologie", "mvf-portal/kardio-portal"),
     ("Diabetes", "mvf-portal/diabetes-portal"),
@@ -115,7 +116,23 @@ BERICHT_ZUSTAENDIG = "mvf-portal"
 # mailchimp_entwurf.py bricht vor dem Entwurf ab und schreibt deshalb auch keine
 # Statusdatei. Ohne diese Kenntnis meldete der Bericht dann neun Mal "keine
 # Statusdatei" und las sich wie ein Ausfall, obwohl es die Absicht ist.
-RUHETAGE = (5, 6)
+# Bis zum 25.12.2026 stand hier RUHETAGE = (5, 6), also der Wochentag allein.
+# An diesem Morgen gingen zwanzig Ausgaben am ersten Weihnachtstag hinaus, und
+# tags zuvor zwanzig an Heiligabend: Beide Tage sind Werktage im Sinne von
+# weekday() < 5, mechanisch war also alles richtig. Feiertage und
+# Redaktionspausen stehen seitdem in hub-scripts/ruhetage.py, die der Workflow
+# nach scripts/gemeinsam holt - dieselbe Datei, die auch die Hubs auswerten.
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent / "gemeinsam"))
+import ruhetage  # noqa: E402
+
+
+def ruhegrund(tag: dt.date) -> str:
+    """Warum an diesem Tag nichts hinausgeht - leer heisst: es geht etwas.
+
+    Die Versandkontrolle holt sich diese Funktion von hier, damit es bei einer
+    Einbindungsstelle bleibt.
+    """
+    return ruhetage.ruht(tag)
 
 
 def hole(repo: str) -> dict | None:
@@ -420,7 +437,7 @@ def bestehende_meldung(praefix: str) -> int | None:
 def main() -> int:
     trocken = "--trocken" in sys.argv
     heute = dt.date.today().isoformat()
-    ruhetag = dt.date.fromisoformat(heute).weekday() in RUHETAGE
+    ruhetag = bool(ruhegrund(dt.date.fromisoformat(heute)))
     zeilen, terminiert, gestoppt, offen, ruhend, wartend = [], 0, 0, 0, 0, 0
     gesammelt: dict[str, list[str]] = {}
     for name, repo in PORTALE:

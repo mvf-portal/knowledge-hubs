@@ -47,6 +47,10 @@ TZ = ZoneInfo("Europe/Berlin")
 #
 # Der Wert muss zu dem in mailchimp_entwurf.py passen: Wird dort wieder am
 # Wochenende versendet, gehoert er auch hier auf False.
+#
+# Er gilt NUR fuer Samstag und Sonntag. Feiertage und Redaktionspausen kommen
+# ueber ruhegrund() aus versand_bericht.py und haengen bewusst nicht an ihm:
+# Ein Feiertag ist keine Einstellung.
 WOCHENENDE_AUS = True
 
 # Die Praefixe holt das Skript aus der portal.json der Hubs, statt sie hier
@@ -54,7 +58,8 @@ WOCHENENDE_AUS = True
 # (versand_bericht, studien_sammeln, abfrage_wache), und eine vierte waere eine
 # vierte Stelle, an der ein neuer Hub vergessen werden kann.
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from versand_bericht import PORTALE, WARTEND, hole  # noqa: E402
+from versand_bericht import (PORTALE, WARTEND, hole,  # noqa: E402
+                            ruhegrund)
 
 ROH_PORTAL = "https://raw.githubusercontent.com/{repo}/main/portal.json"
 
@@ -164,9 +169,11 @@ def main() -> int:
 
     # Vor dem Schluessel geprueft: Am Wochenende gibt es nichts zu fragen, also
     # auch keinen Grund, an einem fehlenden Mailchimp-Schluessel zu scheitern.
-    if WOCHENENDE_AUS and tag.weekday() >= 5 and not a.auch_wochenende:
-        name = "Samstag" if tag.weekday() == 5 else "Sonntag"
-        print(f"{name}, {stempel}: planmaessig kein Versand - nichts zu pruefen.")
+    grund = ruhegrund(tag)
+    if grund and not a.auch_wochenende and (
+            WOCHENENDE_AUS or grund not in ("Samstag", "Sonntag")):
+        print(f"{grund}, {stempel}: planmaessig kein Versand - "
+              f"nichts zu pruefen.")
         return 0
 
     schluessel = os.environ.get("KNOWLEDGEHUBSMC", "").strip()

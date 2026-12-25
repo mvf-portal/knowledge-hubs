@@ -27,6 +27,17 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Ruhetage aus den gemeinsamen Skripten holen
+        # Feiertage und Redaktionspausen stehen in hub-scripts/ruhetage.py,
+        # derselben Stelle, die auch die Hubs auswerten. Eine zweite Kopie hier
+        # liefe auseinander, und zwar still: Der Bericht meldete dann einen
+        # Feiertag als Ausfall oder, schlimmer, einen echten Ausfall als
+        # Feiertag.
+        uses: actions/checkout@v4
+        with:
+          repository: mvf-portal/hub-scripts
+          ref: stabil
+          path: scripts/gemeinsam
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
