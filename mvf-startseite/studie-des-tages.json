@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-25",
+ "aufgenommen": "2026-12-26",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Digitale Technologien in Hospiz- und Palliativversorgung: Nutzung und Haltungen von Fachpersonen",
-  "worum_es_geht": "Nationale Querschnittsstudie unter 618 deutschen Palliativmedizinern zur Adoption, Haltung und wahrgenommenen Barrieren digitaler Gesundheitstechnologien in Hospiz- und Palliativversorgung.",
-  "ergebnis": "Etablierte Tools werden von >99% (Computer, E-Mail) bis 73% (elektronische Patientendokumentation) genutzt; patientenorientierte Technologien (<40%) untergenutzt. 75% nennen unzureichende technische Infrastruktur, 67% begrenzte digitale Kompetenz von Patienten als Barrieren. eHealth-Literacy hoch (M=4,31 auf 1–5-Skala).",
-  "uebertragbarkeit": "Deutsche Routinedaten, direkt transferierbar auf Versorgungspraxis vor Ort",
-  "autoren": "Muehlensiepen F et al.",
-  "zeitschrift": "BMC Palliat Care",
+  "titel": "Organisationsentwicklung in Notaufnahmen: Studie zu Diversität und Chancengleichheit",
+  "worum_es_geht": "Partizipative Studie in fünf deutschen Notaufnahmen zur Erhebung von intersektionalen Disparitäten bei Patienten mit nicht-traumatischen Bauchschmerzen und zur Entwicklung von Organisationsansätzen zur Verbesserung der Versorgung.",
+  "ergebnis": "Studienprotokoll: geplant sind Experteninterviews (n=20), Patientenbefragung (n=576), ethnografische Beobachtungen (n=40), Mitarbeitendenbefragungen (n=25) und Patienteninterviews (n=20), ergänzt durch partizipative Workshops (n=6) zur Co-Entwicklung von Verbesserungsansätzen; Laufzeit Januar 2026 bis Dezember 2028.",
+  "uebertragbarkeit": "Deutsche Studie mit deutschem Versorgungssystem, fünf Notaufnahmen",
+  "autoren": "Bünning F et al.",
+  "zeitschrift": "BMJ Open",
   "jahr": "2026",
-  "pmid": "43235376",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43235376/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43235376"
+  "pmid": "43240982",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43240982/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43240982"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43235376"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43240982"
  }
 }
