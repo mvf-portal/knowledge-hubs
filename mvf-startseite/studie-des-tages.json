@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-26",
+ "aufgenommen": "2026-12-27",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Organisationsentwicklung in Notaufnahmen: Studie zu Diversität und Chancengleichheit",
-  "worum_es_geht": "Partizipative Studie in fünf deutschen Notaufnahmen zur Erhebung von intersektionalen Disparitäten bei Patienten mit nicht-traumatischen Bauchschmerzen und zur Entwicklung von Organisationsansätzen zur Verbesserung der Versorgung.",
-  "ergebnis": "Studienprotokoll: geplant sind Experteninterviews (n=20), Patientenbefragung (n=576), ethnografische Beobachtungen (n=40), Mitarbeitendenbefragungen (n=25) und Patienteninterviews (n=20), ergänzt durch partizipative Workshops (n=6) zur Co-Entwicklung von Verbesserungsansätzen; Laufzeit Januar 2026 bis Dezember 2028.",
-  "uebertragbarkeit": "Deutsche Studie mit deutschem Versorgungssystem, fünf Notaufnahmen",
-  "autoren": "Bünning F et al.",
-  "zeitschrift": "BMJ Open",
+  "titel": "LLM-gestützte Diagnose-Assistenz in Rheumatologie",
+  "worum_es_geht": "Randomisierte kontrollierte Studie zur Wirksamkeit eines zertifizierten Large-Language-Model als Diagnose-Assistenzsystem in der Rheumatologie mit 82 Fachleuten aus sieben Krankenhäusern in zwei Ländern.",
+  "ergebnis": "Top-1-Diagnose-Genauigkeit stieg in Intervention von 22,2% auf 33,3%, in Kontrolle von 23,3% auf 35,0% (aOR 0,99, 95% KI 0,45–2,19; p=0,979 – kein signifikanter Unterschied). LLM-Support reduzierte Case-Processing-Zeit deutlich (94 vs. 206 Sekunden, Differenz –112 s, 95% KI –141 bis –83; p<0,001) und erhöhte wahrgenommene Support-Qualität; aber: persistent overconfidence und AI over-reliance.",
+  "uebertragbarkeit": "Deutschland und Österreich, klinischer Workflow – Methode systemunabhängig.",
+  "autoren": "Kremer P et al.",
+  "zeitschrift": "RMD Open",
   "jahr": "2026",
-  "pmid": "43240982",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43240982/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43240982"
+  "pmid": "43241124",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43241124/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43241124"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43240982"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43241124"
  }
 }
