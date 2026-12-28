@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-27",
+ "aufgenommen": "2026-12-28",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "LLM-gestützte Diagnose-Assistenz in Rheumatologie",
-  "worum_es_geht": "Randomisierte kontrollierte Studie zur Wirksamkeit eines zertifizierten Large-Language-Model als Diagnose-Assistenzsystem in der Rheumatologie mit 82 Fachleuten aus sieben Krankenhäusern in zwei Ländern.",
-  "ergebnis": "Top-1-Diagnose-Genauigkeit stieg in Intervention von 22,2% auf 33,3%, in Kontrolle von 23,3% auf 35,0% (aOR 0,99, 95% KI 0,45–2,19; p=0,979 – kein signifikanter Unterschied). LLM-Support reduzierte Case-Processing-Zeit deutlich (94 vs. 206 Sekunden, Differenz –112 s, 95% KI –141 bis –83; p<0,001) und erhöhte wahrgenommene Support-Qualität; aber: persistent overconfidence und AI over-reliance.",
-  "uebertragbarkeit": "Deutschland und Österreich, klinischer Workflow – Methode systemunabhängig.",
-  "autoren": "Kremer P et al.",
-  "zeitschrift": "RMD Open",
+  "titel": "Geschlechtsspezifische Behandlungserwartungen bei Neurodermitis",
+  "worum_es_geht": "Querschnittsstudie analysierte Behandlungserwartungen von 1.661 Patienten (756 Frauen, 905 Männer) mit mittelschwerer bis schwerer Neurodermitis aus der TREATgermany-Registrierung.",
+  "ergebnis": "Juckreizlinderung höchstes Ziel bei ~90% beider Geschlechter. Frauen berichteten signifikant höhere Erwartungen in 14 von 25 Items; größte Unterschiede bei Selbstvertrauen, Krankheitsprogression-Angst, Behandlungskosten. Frauen priorisierten häufiger Reduktion Arztbesuche und weniger Nebenwirkungen.",
+  "uebertragbarkeit": "Deutschland, TREATgermany-Registrierung; direkt auf deutsches Gesundheitssystem anwendbar.",
+  "autoren": "Preis S et al.",
+  "zeitschrift": "J Dtsch Dermatol Ges",
   "jahr": "2026",
-  "pmid": "43241124",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43241124/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43241124"
+  "pmid": "43229678",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43229678/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43229678"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43241124"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43229678"
  }
 }
