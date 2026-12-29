@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-28",
+ "aufgenommen": "2026-12-29",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Geschlechtsspezifische Behandlungserwartungen bei Neurodermitis",
-  "worum_es_geht": "Querschnittsstudie analysierte Behandlungserwartungen von 1.661 Patienten (756 Frauen, 905 Männer) mit mittelschwerer bis schwerer Neurodermitis aus der TREATgermany-Registrierung.",
-  "ergebnis": "Juckreizlinderung höchstes Ziel bei ~90% beider Geschlechter. Frauen berichteten signifikant höhere Erwartungen in 14 von 25 Items; größte Unterschiede bei Selbstvertrauen, Krankheitsprogression-Angst, Behandlungskosten. Frauen priorisierten häufiger Reduktion Arztbesuche und weniger Nebenwirkungen.",
-  "uebertragbarkeit": "Deutschland, TREATgermany-Registrierung; direkt auf deutsches Gesundheitssystem anwendbar.",
-  "autoren": "Preis S et al.",
-  "zeitschrift": "J Dtsch Dermatol Ges",
+  "titel": "Evidenz und Politikberatung in Unsicherheit: Rolle des RKI in der COVID-19-Pandemie",
+  "worum_es_geht": "Qualitative Studie mit Fokusgruppen und Interviews, die die Schnittstelle zwischen Wissenschaft und Politikberatung beim Robert-Koch-Institut während COVID-19 in Deutschlands föderaler Struktur untersucht.",
+  "ergebnis": "Vier übergeordnete Themen identifiziert: RKI wurde für Expertise und Synthesen geschätzt, aber seine Rolle wurde in strategischen Unsicherheiten unscharf; Mangel an Transparenz bei politischen Entscheidungen; Interdisziplinarität der RKI-Arbeit wurde hervorgehoben; Zusammenarbeit über Ebenen und Öffentlichkommunikation als entscheidend wahrgenommen.",
+  "uebertragbarkeit": "Deutschland, deutsche Daten, direkt übertragbar auf deutsche Public-Health-Strukturen",
+  "autoren": "Berner-Rodoreda A et al.",
+  "zeitschrift": "PLOS Glob Public Health",
   "jahr": "2026",
-  "pmid": "43229678",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43229678/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43229678"
+  "pmid": "43250104",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43250104/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43250104"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43229678"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43250104"
  }
 }
