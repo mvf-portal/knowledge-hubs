@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2026-12-30",
+ "aufgenommen": "2026-12-31",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Food-EPI: 10 Jahre Politikbewertung zur Lebensmittelumgebung in 40+ Ländern",
-  "worum_es_geht": "Narrative Übersichtsarbeit wertet Erfahrungen aus über 40 Ländern bei Implementierung des Healthy Food Environment Policy Index (Food-EPI) aus und beschreibt ein Roadmap für Food-EPI 2.0 als Teil von INFORMAS DECADE2.",
-  "ergebnis": "Food-EPI wurde in über 40 Ländern implementiert und zeigte konsistent Lücken: Fiskalmaßnahmen, Regulierung ungesunder Lebensmittelmarketing, Front-of-Pack-Kennzeichnung und Schulernährungspolitiken schwach; persistente Herausforderungen sind schwaches Monitoring, fragmentierte Governance, limitierte Ressourcen und Industrieeinfluss. Food-EPI 2.0 soll Nachhaltigkeitsaspekte integrieren, Indikatoren erweitern, regionale/lokale Bewertungen ermöglichen und interaktive Dashboards entwickeln.",
-  "uebertragbarkeit": "Daten und Erkenntnisse aus Österreich, Schweiz, Deutschland und anderen Ländern; Governance- und Politikbewertungs-Framework auf deutsches System direkt übertragbar.",
-  "autoren": "Vandevijvere S et al.",
-  "zeitschrift": "Obes Rev",
+  "titel": "Kosten von Hepatitis A in Deutschland aktualisiert",
+  "worum_es_geht": "Kostenanalyse-Modell der Hepatitis-A-Erkrankung in Deutschland mit aktuellen Daten zu direkten medizinischen Ausgaben und Produktivitätsverlusten.",
+  "ergebnis": "Stationäre Vergütung 3.880–4.148 €, direkte medizinische Ausgaben 2.522–2.693 € pro Patient. Produktivitätsverlust 5.610 €, Gesamtkosten ≥16 Jahre 5.553 € pro Patient. Gesellschaftliche Kosten für 1.467 Fälle (2025): 8,15 Millionen €. Hospitalisierungswahrscheinlichkeit 64 %, mittlere Arbeitsunfähigkeit 35,08 Tage.",
+  "uebertragbarkeit": "Deutsche Routinedaten, GKV-Perspektive, aktuelle Vergütungsparameter 2025–2026",
+  "autoren": "Diel R et al.",
+  "zeitschrift": "GMS Hyg Infect Control",
   "jahr": "2026",
-  "pmid": "43223697",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223697/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43223697"
+  "pmid": "43255631",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43255631/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43255631"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43223697"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43255631"
  }
 }
