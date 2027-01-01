@@ -51,6 +51,7 @@ env:
     schlaf-portal
     onkologie-portal kardio-portal diabetes-portal
     auge-portal muskel-portal kinder-portal neuro-portal genom-portal
+    regio-portal notfall-portal oegd-portal derma-portal reha-portal
 
   # Hubs, die Studien holen, aber noch NICHT versenden, mit eigenem Takt:
   # Repo:Tage, durch Leerzeichen getrennt. Sie stehen NICHT in HUBS, weil der

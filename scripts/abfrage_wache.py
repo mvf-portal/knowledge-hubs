@@ -61,6 +61,7 @@ PORTALE = [
     ("Adipositas", "mvf-portal/adipositas-portal"),
     ("Patientensicherheit", "mvf-portal/safety-portal"),
     ("Psychische Gesundheit", "mvf-portal/mental-portal"),
+    ("Schlafmedizin", "mvf-portal/schlaf-portal"),
     ("Onkologie", "mvf-portal/onkologie-portal"),
     ("Kardiologie", "mvf-portal/kardio-portal"),
     ("Diabetes", "mvf-portal/diabetes-portal"),
@@ -70,6 +71,11 @@ PORTALE = [
     ("Neurologie", "mvf-portal/neuro-portal"),
     ("Genommedizin & Seltene Erkrankungen", "mvf-portal/genom-portal"),
     ("Landmark-Studien", "mvf-portal/landmark-portal"),
+    ("Regionale Versorgung", "mvf-portal/regio-portal"),
+    ("Notfall- & Akutversorgung", "mvf-portal/notfall-portal"),
+    ("Öffentlicher Gesundheitsdienst", "mvf-portal/oegd-portal"),
+    ("Dermatologie", "mvf-portal/derma-portal"),
+    ("Rehabilitation & Teilhabe", "mvf-portal/reha-portal"),
 ]
 
 

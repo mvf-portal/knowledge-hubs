@@ -77,6 +77,12 @@ LAEUFE = [
     ("Kinder- und Jugendmedizin", "mvf-portal/kinder-portal", "update-studies.yml"),
     ("Neurologie", "mvf-portal/neuro-portal", "update-studies.yml"),
     ("Genommedizin & Seltene Erkrankungen", "mvf-portal/genom-portal", "update-studies.yml"),
+    # Seit 01.01.2027 scharf: Anmeldekette auf dem MVF-Server steht
+    ("Regionale Versorgung", "mvf-portal/regio-portal", "update-studies.yml"),
+    ("Notfall- & Akutversorgung", "mvf-portal/notfall-portal", "update-studies.yml"),
+    ("Öffentlicher Gesundheitsdienst", "mvf-portal/oegd-portal", "update-studies.yml"),
+    ("Dermatologie", "mvf-portal/derma-portal", "update-studies.yml"),
+    ("Rehabilitation & Teilhabe", "mvf-portal/reha-portal", "update-studies.yml"),
 ]
 
 # Hubs, die Studien holen, aber noch NICHT versenden, und mit eigenem Takt.

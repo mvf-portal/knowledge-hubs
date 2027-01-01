@@ -665,6 +665,15 @@
          Englisch: startseite_neu.NETZ_EN uebersetzt die Texte fuer /en/. -->
     <style>
       .dsw{ position:relative; margin-left:auto; display:flex; align-items:center; }
+      /* Die Lupe sitzt im selben Behaelter wie der Darstellungsschalter und
+         erbt dessen Knopfgestaltung. Ein eigener relativer Behaelter, damit
+         ihr Menue an ihr haengt und nicht am Nachbarn. */
+      .lupe{ position:relative; display:flex; align-items:center; margin-right:8px; }
+      .lupe .dsw-menue{ width:208px; }
+      .lupe-wert{ position:absolute; right:-2px; bottom:-3px; font-size:9px; font-weight:700;
+                  line-height:1; color:#C9D6F2; background:#14202E; border-radius:3px;
+                  padding:1px 2px; pointer-events:none; }
+      .lupe-knopf[data-stufe="100"] .lupe-wert{ display:none; }
       .dsw ~ .netz-rechts{ margin-left:14px; }  /* ~ statt +: dazwischen steht das <script> */
       .dsw-knopf{ width:34px; height:27px; border:1px solid #3A4A60; border-radius:6px; background:transparent;
                   display:flex; align-items:center; justify-content:center; cursor:pointer; padding:0; }
@@ -694,6 +703,21 @@
       @media print{ .dsw{ display:none !important; } }
     </style>
     <div class="dsw">
+      <div class="lupe">
+        <button class="dsw-knopf lupe-knopf" type="button" id="lupeKnopf" data-stufe="100"
+                aria-haspopup="menu" aria-expanded="false" aria-controls="lupeMenue"
+                title="Ansicht vergrößern" aria-label="Ansicht vergrößern, derzeit 100 Prozent">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#C9D6F2" stroke-width="2"/><path d="M15.5 15.5 21 21M7.5 10.5h6M10.5 7.5v6" stroke="#C9D6F2" stroke-width="2" stroke-linecap="round"/></svg>
+          <span class="lupe-wert" aria-hidden="true">100</span>
+        </button>
+        <div class="dsw-menue" id="lupeMenue" role="menu" aria-label="Ansicht vergrößern" hidden>
+          <span class="dsw-titel">ANSICHT VERGRÖSSERN</span>
+          <button type="button" role="menuitemradio" data-zoom="100" aria-checked="true"><span>Normal (100 %)</span><i>✓</i></button>
+          <button type="button" role="menuitemradio" data-zoom="200" aria-checked="false"><span>Groß (200 %)</span><i>✓</i></button>
+          <button type="button" role="menuitemradio" data-zoom="400" aria-checked="false"><span>Sehr groß (400 %)</span><i>✓</i></button>
+          <span class="dsw-fuss">Vergrößert die ganze Seite, nicht nur die Schrift. Die Wahl gilt für alle Angebote. Bei 400 % muss auf schmalen Fenstern seitlich gescrollt werden.</span>
+        </div>
+      </div>
       <button class="dsw-knopf" type="button" id="dswKnopf" aria-haspopup="menu" aria-expanded="false" aria-controls="dswMenue"
               title="Darstellung" aria-label="Darstellung: hell, dunkel oder wie Ihr Gerät">
         <svg class="sonne" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="#F2B84B" stroke-width="2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.3 5.3l1.8 1.8M16.9 16.9l1.8 1.8M5.3 18.7l1.8-1.8M16.9 7.1l1.8-1.8" stroke="#F2B84B" stroke-width="2" stroke-linecap="round"/></svg>
@@ -748,6 +772,68 @@
       document.addEventListener("click", function (e) { if (!menue.hidden && !e.target.closest(".dsw")) zu(); });
       document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menue.hidden) { zu(); knopf.focus(); } });
     })();
+
+    // ---- Lupe -------------------------------------------------------------
+    // Vertrag wie beim Darstellungsschalter: Cookie "mvf-zoom" = 125|150|200|300,
+    // bei 100 geloescht (Max-Age=0); Domain=.m-vf.de, Path=/, ein Jahr,
+    // SameSite=Lax, Secure nur unter https. Kein localStorage - der gaelte nur
+    // je Subdomain, und die Wahl soll fuer alle Angebote der Reihe gelten.
+    // Der Datenschutztext dazu steht in recht_neu.py, Abschnitt 2, #darstellung.
+    (function () {
+      var knopf = document.getElementById("lupeKnopf"), menue = document.getElementById("lupeMenue");
+      if (!knopf || !menue) return;
+      // Zwei Stufen genuegen (Peter, 24.11.2026). Wer die Lupe braucht, soll nicht
+      // erst waehlen muessen, und sechs Eintraege sind fuer eine Hilfe gegen
+      // schlechtes Sehen selbst eine Huerde.
+      var STUFEN = ["100", "200", "400"];
+      function lesen() {
+        var m = document.cookie.match(/(?:^|;\s*)mvf-zoom=(\d+)/);
+        return (m && STUFEN.indexOf(m[1]) > -1) ? m[1] : "100";
+      }
+      function schreiben(w) {
+        var d = /(^|\.)m-vf\.de$/.test(location.hostname) ? "; Domain=.m-vf.de" : "";
+        var sicher = location.protocol === "https:" ? "; Secure" : "";
+        document.cookie = "mvf-zoom=" + (w === "100" ? "; Max-Age=0" : w + "; Max-Age=31536000")
+          + "; Path=/; SameSite=Lax" + d + sicher;
+      }
+      function anwenden(w) {
+        // zoom statt transform: Es wirkt auf die Pixelwerte dieser Seite UND
+        // verkleinert die Ansichtsbreite, die Seite bricht also um, statt den
+        // Leser quer scrollen zu lassen.
+        document.documentElement.style.zoom = (w === "100") ? "" : (parseInt(w, 10) / 100);
+        knopf.setAttribute("data-stufe", w);
+        knopf.setAttribute("aria-label", "Ansicht vergrößern, derzeit " + w + " Prozent");
+        var anzeige = knopf.querySelector(".lupe-wert");
+        if (anzeige) anzeige.textContent = w;
+        menue.querySelectorAll("[data-zoom]").forEach(function (b) {
+          b.setAttribute("aria-checked", b.getAttribute("data-zoom") === w ? "true" : "false");
+        });
+      }
+      function zu() { menue.hidden = true; knopf.setAttribute("aria-expanded", "false"); }
+      anwenden(lesen());
+      knopf.addEventListener("click", function (e) {
+        e.stopPropagation();
+        // Das Nachbarmenue zuklappen: Es liegt im selben Behaelter, der
+        // Aussenklick-Waechter dort greift also nicht.
+        var nachbar = document.getElementById("dswMenue");
+        if (nachbar && !nachbar.hidden) {
+          nachbar.hidden = true;
+          document.getElementById("dswKnopf").setAttribute("aria-expanded", "false");
+        }
+        var auf = menue.hidden;
+        menue.hidden = !auf;
+        knopf.setAttribute("aria-expanded", auf ? "true" : "false");
+        if (auf) { var b = menue.querySelector('[aria-checked="true"]'); if (b) b.focus(); }
+      });
+      menue.addEventListener("click", function (e) {
+        var b = e.target.closest("[data-zoom]");
+        if (!b) return;
+        var w = b.getAttribute("data-zoom");
+        schreiben(w); anwenden(w); zu(); knopf.focus();
+      });
+      document.addEventListener("click", function (e) { if (!menue.hidden && !e.target.closest(".lupe")) zu(); });
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !menue.hidden) { zu(); knopf.focus(); } });
+    })();
     </script>
     <!-- DARSTELLUNG-ENDE -->
     <div class="netz-rechts">
@@ -763,9 +849,10 @@
     <div class="wrap"><div class="netz-mega-karte">
       <div class="netz-spalten">
         <div class="netz-gruppe">
-          <h3>Versorgungsthemen · 13</h3>
+          <h3>Versorgungsthemen · 18</h3>
           <ul>
             <li><a data-domain="wissen.m-vf.de" href="https://wissen.m-vf.de/">Versorgungsforschung</a></li>
+            <li><a data-domain="derma.m-vf.de" href="https://derma.m-vf.de/">Dermatologie</a></li>
             <li><a data-domain="ki.m-vf.de" href="https://ki.m-vf.de/">Digitalisierung, KI &amp; Gesundheit</a></li>
             <li><a data-domain="gender.m-vf.de" href="https://gender.m-vf.de/">Geschlechtersensible Medizin</a></li>
             <li><a data-domain="longevity.m-vf.de" href="https://longevity.m-vf.de/">Gesundes Altern &amp; Longevity</a></li>
@@ -774,9 +861,13 @@
             <li><a data-domain="impfen.m-vf.de" href="https://impfen.m-vf.de/">Impfen &amp; Prävention</a></li>
             <li><a data-domain="landmark.m-vf.de" href="https://landmark.m-vf.de/">Landmark-Studien</a></li>
             <li><a data-domain="ncd.m-vf.de" href="https://ncd.m-vf.de/">NCD/Chronische Krankheiten</a></li>
+            <li><a data-domain="notfall.m-vf.de" href="https://notfall.m-vf.de/">Notfall- &amp; Akutversorgung</a></li>
+            <li><a data-domain="oegd.m-vf.de" href="https://oegd.m-vf.de/">Öffentlicher Gesundheitsdienst</a></li>
             <li><a data-domain="safety.m-vf.de" href="https://safety.m-vf.de/">Patientensicherheit</a></li>
             <li><a data-domain="pflege.m-vf.de" href="https://pflege.m-vf.de/">Pflege &amp; Langzeitversorgung</a></li>
             <li><a data-domain="mental.m-vf.de" href="https://mental.m-vf.de/">Psychische Gesundheit</a></li>
+            <li><a data-domain="regio.m-vf.de" href="https://regio.m-vf.de/">Regionale Versorgung</a></li>
+            <li><a data-domain="reha.m-vf.de" href="https://reha.m-vf.de/">Rehabilitation &amp; Teilhabe</a></li>
             <li><a data-domain="schlaf.m-vf.de" href="https://schlaf.m-vf.de/">Schlafmedizin</a></li>
           </ul>
         </div>
@@ -932,7 +1023,7 @@
 <header class="top">
   <div class="wrap kopf-oben">
     <div>
-      <a class="zurueck" href="/">← Alle 22 Knowledge-Hubs</a>
+      <a class="zurueck" href="/">← Alle 27 Knowledge-Hubs</a>
       <p class="eyebrow">Monitor Versorgungsforschung · Knowledge-Hubs</p>
       <h1>CuratioHub</h1>
       <p class="untertitel">Das Karriere- und Jobportal der Knowledge-Hubs</p>
@@ -970,18 +1061,23 @@
     </div>
     <p class="stand-suche" id="standSuche" role="status"></p>
     <div class="themen" id="themen">
+      <button type="button" class="thema-chip" data-de="Psoriasis" data-en="">Dermatologie</button>
       <button type="button" class="thema-chip" data-de="Medizininformatik" data-en="artificial intelligence health care">KI</button>
       <button type="button" class="thema-chip" data-de="Frauengesundheit" data-en="sex and gender differences health">Geschlechtersensible Medizin</button>
       <button type="button" class="thema-chip" data-de="Geriatrie" data-en="healthy ageing">Longevity</button>
       <button type="button" class="thema-chip" data-de="Gesundheitskompetenz" data-en="health literacy">Gesundheitskompetenz</button>
       <button type="button" class="thema-chip" data-de="Klimaanpassung" data-en="climate change health">Klima</button>
       <button type="button" class="thema-chip" data-de="Infektionsepidemiologie" data-en="vaccination">Impfen</button>
-      <button type="button" class="thema-chip" data-de="Gesamtsterblichkeit" data-en="">Landmark-Studien</button>
+      <button type="button" class="thema-chip" data-de="Gesamtsterblichkeit" data-en="clinical trial funding">Landmark-Studien</button>
       <button type="button" class="thema-chip" data-de="Epidemiologie" data-en="chronic disease management">NCD/Chronische Krankheiten</button>
+      <button type="button" class="thema-chip" data-de="Triage" data-en="">Notfallversorgung</button>
+      <button type="button" class="thema-chip" data-de="Impfquote" data-en="">Öffentliche Gesundheit</button>
       <button type="button" class="thema-chip" data-de="Klinisches Risikomanagement" data-en="patient safety">Patientensicherheit</button>
       <button type="button" class="thema-chip" data-de="Pflegewissenschaft" data-en="long-term care">Pflege</button>
       <button type="button" class="thema-chip" data-de="Psychische Gesundheit" data-en="mental health services">Psychische Gesundheit</button>
-      <button type="button" class="thema-chip" data-de="Schlafapnoe" data-en="">Schlafmedizin</button>
+      <button type="button" class="thema-chip" data-de="Bedarfsplanung" data-en="">Regionale Versorgung</button>
+      <button type="button" class="thema-chip" data-de="Medizinische Rehabilitation" data-en="">Rehabilitation & Teilhabe</button>
+      <button type="button" class="thema-chip" data-de="Schlafapnoe" data-en="sleep medicine">Schlafmedizin</button>
       <button type="button" class="thema-chip" data-de="Versorgungsforschung" data-en="health services research">Versorgungsforschung</button>
       <button type="button" class="thema-chip" data-de="Adipositas" data-en="obesity treatment">Adipositas</button>
       <button type="button" class="thema-chip" data-de="Augenheilkunde" data-en="ophthalmology research">Augenheilkunde</button>
@@ -1096,7 +1192,7 @@
     <p>Die Leserschaft von <i>Monitor Versorgungsforschung</i> und der Knowledge-Hubs ist
     genau die, die hier gesucht wird: Forschende, Ärztinnen und Ärzte, Fachleute aus
     Kassen, Kliniken und Selbstverwaltung. Eine Stellenanzeige erreicht sie über die
-    Zeitschrift, die Portale und die täglichen Newsletter der 22 Hubs.</p>
+    Zeitschrift, die Portale und die täglichen Newsletter der 27 Hubs.</p>
     <p>Sie wollen Ihre Mitarbeitersuche mit einer <b>Printanzeige in der kommenden
     Ausgabe</b> unterstützen? Formate, Termine und Preise stehen in den Mediadaten —
     schauen Sie dort zuerst hinein und schreiben Sie dann an Anke Heiser,
@@ -1188,7 +1284,7 @@
   </nav>
 </div>
 
-    <p class="stand">Stand der Kachelliste: 21.12.2026. Alle Suchadressen wurden am 01.09.2026 im Browser geprüft.</p>
+    <p class="stand">Stand der Kachelliste: 01.01.2027. Alle Suchadressen wurden am 01.09.2026 im Browser geprüft.</p>
   </div>
 </footer>
 

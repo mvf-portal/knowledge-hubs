@@ -60,6 +60,7 @@ PORTALE = [
     # erzeugt aus portale.json von portale_pflegen.py - nicht von Hand aendern
     ("Adipositas", "adipositas.m-vf.de", "mvf-portal/adipositas-portal"),
     ("Augenheilkunde", "auge.m-vf.de", "mvf-portal/auge-portal"),
+    ("Dermatologie", "derma.m-vf.de", "mvf-portal/derma-portal"),
     ("Diabetes", "diabetes.m-vf.de", "mvf-portal/diabetes-portal"),
     ("Digitalisierung, KI & Gesundheit", "ki.m-vf.de", "mvf-portal/ki-gesundheit-portal"),
     ("Genommedizin & Seltene Erkrankungen", "genom.m-vf.de", "mvf-portal/genom-portal"),
@@ -74,11 +75,16 @@ PORTALE = [
     ("Muskuloskelettale Erkrankungen", "muskel.m-vf.de", "mvf-portal/muskel-portal"),
     ("NCD/Chronische Krankheiten", "ncd.m-vf.de", "mvf-portal/ncd-portal"),
     ("Neurologie", "neuro.m-vf.de", "mvf-portal/neuro-portal"),
+    ("Notfall- & Akutversorgung", "notfall.m-vf.de", "mvf-portal/notfall-portal"),
     ("Onkologie", "onkologie.m-vf.de", "mvf-portal/onkologie-portal"),
     ("Patientensicherheit", "safety.m-vf.de", "mvf-portal/safety-portal"),
     ("Pflege & Langzeitversorgung", "pflege.m-vf.de", "mvf-portal/pflege-portal"),
     ("Psychische Gesundheit", "mental.m-vf.de", "mvf-portal/mental-portal"),
+    ("Regionale Versorgung", "regio.m-vf.de", "mvf-portal/regio-portal"),
+    ("Rehabilitation & Teilhabe", "reha.m-vf.de", "mvf-portal/reha-portal"),
+    ("Schlafmedizin", "schlaf.m-vf.de", "mvf-portal/schlaf-portal"),
     ("Versorgungsforschung", "wissen.m-vf.de", "mvf-portal/versorgungsforschung-portal"),
+    ("Öffentlicher Gesundheitsdienst", "oegd.m-vf.de", "mvf-portal/oegd-portal"),
 ]
 ROH = "https://raw.githubusercontent.com/{repo}/main/studien-archiv.json"
 TAGE = 14
