@@ -1,6 +1,6 @@
 {
  "rubrik": "Studie des Tages",
- "aufgenommen": "2027-01-01",
+ "aufgenommen": "2027-01-02",
  "portal": {
   "name": "Knowledge-Hub Versorgungsforschung",
   "url": "https://wissen.m-vf.de/",
@@ -8,19 +8,19 @@
   "logo_alt": "Logo der Knowledge-Hubs von Monitor Versorgungsforschung"
  },
  "studie": {
-  "titel": "Regionale Gesundheitsplanung in Deutschland: Rolle der Versorgungsforschung",
-  "worum_es_geht": "Deutscher Expertentext: Bewertung und Weiterentwicklung regionaler Gesundheitsplanung mit Fokus auf Rolle der Versorgungsforschung in Planung, Monitoring und Steuerung.",
-  "ergebnis": "Text betont zentrale Rolle der Versorgungsforschung bei: (1) Bedarfsidentifikation, (2) Monitoring von Versorgungsqualität und Ergebnissen, (3) Evaluierung von Planungsmaßnahmen, (4) Unterstützung bei Steuerungsentscheidungen. Kernaussage: Systematische Versorgungsforschung essentiell für evidenzbasierte, nachhaltige Regionalplanung.",
-  "uebertragbarkeit": "Deutsche Gesetzliche Versicherung; direkt auf deutsches Planungssystem anwendbar.",
-  "autoren": "Kleinke F et al.",
-  "zeitschrift": "Gesundheitswesen",
+  "titel": "Netzwerk-basierte Präzisionsonkologie verbessert Überlebenschancen bei Lungenkrebs",
+  "worum_es_geht": "Retrospektive Kohortenstudie zur Auswirkung der strukturierten Genomischen Medizin auf die Gesamtüberlebensrate von Patienten mit fortgeschrittenem nicht-kleinzelligem Lungenkarzinom in der Routineversorgung in Deutschland.",
+  "ergebnis": "NGM-Teilnehmer (n=666) hatten längeres Gesamtüberleben als Kontrollen außerhalb des Netzwerks (n=3330): Median OS 1,02 vs. 0,65 Jahre, HR 0,74 (95% KI 0,68–0,81), p<0,001. Ein-Jahres-Überlebensrate 50,6% vs. 35,9%, Fünf-Jahres-Rate 11,4% vs. 7,1%. NGM-Patienten erhielten häufiger Tyrosinkinasehemmer (5,9% vs. 3,5%) und Immuntherapie (9,9% vs. 6,4%).",
+  "uebertragbarkeit": "Deutsche Routinedaten, gesetzlich Versicherte (AOK), strukturiertes Versorgungsnetzwerk",
+  "autoren": "Kron A et al.",
+  "zeitschrift": "Eur J Cancer",
   "jahr": "2026",
-  "pmid": "43223622",
-  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43223622/",
-  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43223622"
+  "pmid": "43262819",
+  "pubmed": "https://pubmed.ncbi.nlm.nih.gov/43262819/",
+  "im_hub": "https://wissen.m-vf.de/neue-studien.html#studie-43262819"
  },
  "knopf": {
   "text": "Zur Studie",
-  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43223622"
+  "url": "https://wissen.m-vf.de/neue-studien.html#studie-43262819"
  }
 }
